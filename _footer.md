@@ -1,0 +1,1 @@
+[The Register-Guard](http://www.registerguard.com)
