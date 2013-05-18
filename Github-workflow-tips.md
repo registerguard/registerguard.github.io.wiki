@@ -410,7 +410,7 @@ What has worked for me:
 1. Initialize a new repository in the same folder and link it to github:  
     ```bash
     $ git init
-    $ git remote add origin git@github.com:registerguard/registerguard.github.com.wiki.git
+    $ git remote add origin git@github.com:user/repo.wiki.git
     ```
 1. Now commit your current version of code:
     ```bash
