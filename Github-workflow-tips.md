@@ -19,6 +19,7 @@
 	- [How do I start a read-only repo on a server?](Github-workflow-tips#q-how-do-i-start-a-read-only-repo-on-a-server)
 	- [I want to reference another repo from my repo ... How can I version control code inside of another repo?](Github-workflow-tips#q-i-want-to-reference-another-repo-from-my-repo--how-can-i-version-control-code-inside-of-another-repo)
 	- [How do I setup Brew (Mac) to be the default Git command/resource?](Github-workflow-tips#q-how-do-i-setup-brew-mac-to-be-the-default-git-commandresource)
+	- [OMG! I've commited sensitive information to my repo/wiki, how can I undo????](Github-workflow-tips#q-omg-ive-commited-sensitive-information-to-my-repowiki-how-can-i-undo)
 
 ---
 
@@ -384,3 +385,43 @@ $ brew doctor
 Now, start a new terminal session and run the above `$ git --version` and `$ which git` commands.
 
 See here for more [tips on using Brew](https://github.com/registerguard/registerguard.github.com/wiki/Brew-Node-NPM-Grunt-tips).
+
+---
+
+##### Q: OMG! I've commited sensitive information to my repo/wiki, how can I undo????
+
+**A:** Yah, that sucks ...
+
+Here's one way:
+
+[Remove sensitive data](https://help.github.com/articles/remove-sensitive-data)
+
+What has worked for me:
+
+1. Clone the repo (using a WIKI as an example):  
+    ```bash
+    $ git clone https://github.com/user/repo.wiki.git
+    ```
+1. Move to that directory:  
+    ```bash
+    cd repo.wiki/
+    ```
+1. Delete the hidden `.git` folder.
+1. Initialize a new repository in the same folder and link it to github:  
+    ```bash
+    $ git init
+    $ git remote add origin git@github.com:registerguard/registerguard.github.com.wiki.git
+    ```
+1. Now commit your current version of code:
+    ```bash
+    $ git add *
+    $ git commit -am 'Hello world!'
+    ```
+1. Finally, **force** (`-f`) update on GitHub:
+    ```bash
+    $ git push -f origin master
+    ```
+
+The same/more info can be found here:
+
+[how to delete all commit history in github](http://stackoverflow.com/a/13716732/922323)
