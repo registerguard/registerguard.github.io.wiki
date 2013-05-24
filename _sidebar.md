@@ -1,7 +1,7 @@
 * [[AP wire hosted by Django]]
 * [[Brew Node NPM Grunt tips]]
 * [[Github workflow tips]]
-	* [[ST2: Example GitHub workflow and how to update Git sub modules]]
+	* [[Example GitHub workflow and how to update Git sub modules]]
 * [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
 * [[Links & resources]]
 * [[NGINX]]

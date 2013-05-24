@@ -4,6 +4,10 @@
 
 ## [[Github workflow tips]]
 
+* [[Example GitHub workflow and how to update Git sub modules]]
+
+--
+
 ## [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
 
 ## [[Links & resources]]
