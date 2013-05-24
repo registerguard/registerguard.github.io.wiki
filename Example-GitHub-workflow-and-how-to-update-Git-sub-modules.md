@@ -7,7 +7,7 @@
 
 ---
 
-### 1) Change folder name in a [repository](https://github.com/registerguard/benjamins) that's a Git sub-module of [another repository](https://github.com/registerguard/django-ad-manager).
+##### Change folder name in a [repository](https://github.com/registerguard/benjamins) that's a Git sub-module of [another repository](https://github.com/registerguard/django-ad-manager).
 
 * Clone sub-module repo locally.
 	* Make sure you're working on the right branch (in this case, I want to be in `master`).
@@ -18,7 +18,7 @@
 Done.
 
 
-### 2) Update Git sub-module in parent repo and push everything back up to GitHub.
+##### Update Git sub-module in parent repo and push everything back up to GitHub.
 
 For related information on how to setup a sub-module, see here:
 
@@ -33,7 +33,7 @@ For related information on how to setup a sub-module, see here:
 * Next, go GitHub for Mac/Windows app and you should see that there's a change to commit (the hash for the sub-module will be different and needing to be committed). Commit and sync your changes.
 	* Alternatively, if you are using the command line, `cd` to the parent repository and do `$ git commit -am 'Set sub-module version to x.x.x'`.
 
-### Update repo on live server (including sub-modules).
+##### Update repo on live server (including sub-modules).
 
 * `ssh` to production/live/test server (whatever), `cd` to folder that houses your GitHub repository
 * `$ git pull --recurse-submodules && git submodule update` ([see here](http://stackoverflow.com/a/8084186/922323)).  
@@ -48,7 +48,7 @@ $ git status # Shows you current status of commits
 $ git diff # Shows difference between local and github repo. (use 'q' to quit)
 ```
 
-### Because this example is a demo app, we'll need to `collect static` and clean up leftover files.
+##### Because this example is a demo app, we'll need to `collect static` and clean up leftover files.
 
 `cd` to your Djanog project's root and run:
 
