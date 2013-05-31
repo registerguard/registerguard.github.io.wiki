@@ -18,9 +18,12 @@ tail -f foo.access.log
 tail foo.access.log
 ```
 
-You might want to instead use explicit paths:
+You sometimes might want to instead use explicit paths:
 
-... tail -f /your/log/location/foo.access.log etc.
+```bash
+tail -f /your/log/location/foo.access.log
+```
+etc.
 
 They'll stay in your history for next time, and it lets you cd navigate
 anywhere you wish in that terminal session and simply up-arrow to tail
