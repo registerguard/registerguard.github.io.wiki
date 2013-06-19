@@ -161,6 +161,8 @@ Changed to:
 
 See: [Homebrew wants me to amend my PATH. No clue how](http://stackoverflow.com/questions/10343834/homebrew-wants-me-to-amend-my-path-no-clue-how?rq=1)
 
+**Note:** A quick way to get to the `/private/etc/paths` file is to go to the Finder, type <kbd>Shift</kbd> + <kbd>Command</kbd> + <kbd>G</kbd> and enter-in `/private/etc/`. From there, find the `paths` file, open and edit it.
+
 ---
 
 I ended up un-installing Node's `.pkg` install and installed it using Homebrew instead.
