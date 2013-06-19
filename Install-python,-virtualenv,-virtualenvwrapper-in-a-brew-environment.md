@@ -102,7 +102,7 @@ export PATH=/usr/local/share/python:$PATH
 
 If you have a `~/.profile`, then you could add the above line to that.
 
-----
+--
 
 **2013/06/19 UPDATE:** When running `$ brew doctor`, I got this message:
 
@@ -117,7 +117,7 @@ anew with `pip install --upgrade`.
 
 ... Which means that adding `/usr/local/share/python` to your path is no longer needed.
 
-----
+--
 
 It's also good to know that the order of profile-related files loads in this order:
 
