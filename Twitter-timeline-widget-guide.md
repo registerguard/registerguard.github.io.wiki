@@ -102,7 +102,7 @@ Once you've embedded the above HTML onto a page, you can then use the following 
 
 Attribute | Value
 --: | :--
-`data-screen-name` | `mickyhulse`
+`data-screen-name` | `rgsports`
 `data-user-id` | `12345`
 `data-show-replies` | `true`
 
@@ -110,7 +110,7 @@ Attribute | Value
 
 Attribute | Value
 --: | :--
-`data-favorites-screen-name` | `mickyhulse`
+`data-favorites-screen-name` | `rgsports`
 `data-favorites-user-id` | `12345`
 
 #### Lists:
