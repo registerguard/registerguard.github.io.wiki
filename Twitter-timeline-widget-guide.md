@@ -21,7 +21,7 @@ Because we use Twitter widgets on a regular basis, I've included a variation of 
 
 I've created 4 widgets that can be tailored for us to use on our site. Out of the box, these widgets look like:
 
-### User timeline:
+### User:
 
 ```html
 <a 
@@ -98,7 +98,7 @@ Attribute | Value
 
 Once you've embedded the above HTML onto a page, you can then use the following attributes to override the source timeline:
 
-#### Users:
+#### User:
 
 Attribute | Value
 --: | :--
@@ -113,7 +113,7 @@ Attribute | Value
 `data-favorites-screen-name` | `rgsports`
 `data-favorites-user-id` | `12345`
 
-#### Lists:
+#### List:
 
 Attribute | Value
 --: | :--
