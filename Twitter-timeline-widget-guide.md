@@ -1,4 +1,4 @@
-## Available widget categories
+## Categories
 
 At this time (June, 2013), there's four types of [Twitter widgets](https://dev.twitter.com/docs/embedded-timelines):
 

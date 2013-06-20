@@ -9,7 +9,7 @@
 * [[Style Guide]]
 * [[Sublime Text 2]]
 	* [[ST2: Monokai Theme]]
-* [[Twitter widget guide]]
+* [[Twitter timeline widget guide]]
 * [[Unix tips & stuff]]
 * [[XAMPP: Mac]]
 * [[XAMPP: Windows]]
