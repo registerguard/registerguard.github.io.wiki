@@ -69,7 +69,7 @@ I've created 4 widgets that can be tailored for us to use on our site. Out of th
 </a>
 ```
 
-Note that the value of `data-widget-id` is the code that determines the widget category.
+Note that the value of `data-widget-id` is the code that determines the **default** widget category.
 
 **Important:** It is required to have a `twitter-timeline` class.
 
