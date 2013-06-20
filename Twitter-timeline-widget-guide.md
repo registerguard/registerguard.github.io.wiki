@@ -2,10 +2,10 @@
 
 At this time (June, 2013), there's four types of [Twitter widgets](https://dev.twitter.com/docs/embedded-timelines):
 
-1. User timeline
-1. Favorites
-1. List
-1. Search
+1. [User timeline](Twitter-timeline-widget-guide#user-timeline)
+1. [Favorites](Twitter-timeline-widget-guide#favorites)
+1. [List](Twitter-timeline-widget-guide#list)
+1. [Search](Twitter-timeline-widget-guide#search)
 
 ## Javascript
 
