@@ -24,7 +24,7 @@
 
 --
 
-## [[Twitter widget guide]]
+## [[Twitter timeline widget guide]]
 
 ## [[Unix tips & stuff]]
 
