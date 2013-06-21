@@ -2,10 +2,10 @@
 
 At this time (June, 2013), there's four types of [Twitter widgets](https://dev.twitter.com/docs/embedded-timelines):
 
-1. [User timeline](Twitter-timeline-widget-guide#user-timeline)
-1. [Favorites](Twitter-timeline-widget-guide#favorites)
-1. [List](Twitter-timeline-widget-guide#list)
-1. [Search](Twitter-timeline-widget-guide#search)
+1. User timeline
+1. Favorites
+1. List
+1. Search
 
 ## Javascript
 
@@ -15,67 +15,21 @@ The twitter widget HTML requires the below Javascript to run:
 <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
 ```
 
-Because we use Twitter widgets on a regular basis, I've included a variation of the above Javascript into our templates. This means that **you only need the below HTML in order to get a Twitter widget to work on any of our pages**.
+**IMPORTANT:** Because we use Twitter widgets on a regular basis, I've included a variation of the above Javascript into our templates. This means that **you only need the below HTML in order to get a Twitter widget to work on any of our pages**.
 
-## Examples
+## Example markup
 
-I've created 4 widgets that can be tailored for us to use on our site. Out of the box, these widgets look like:
+At this time, there's one widget (with a label of **"Tweets by The Register-Guard (@registerguard)"**) which can be used for all of our widget needs except for "search" widgets.
 
-### User:
+To view the default widget markup, and see examples of how to modify this code, [check out the demo page](http://registerguard.github.io/bulldog/build/files/test/twitter-widgets.html).
 
-```html
-<a 
-	class="twitter-timeline" 
-	href="https://twitter.com/registerguard" 
-	data-widget-id="347149624567558145"
->
-		Tweets by @registerguard
-</a>
-```
-
-### Favorites:
-
-```html
-<a 
-	class="twitter-timeline" 
-	href="https://twitter.com/registerguard/favorites" 
-	data-widget-id="347415474230939648"
->
-	Favorite Tweets by @registerguard
-</a>
-```
-
-### List:
-
-```html
-<a 
-	class="twitter-timeline"
-	href="https://twitter.com/registerguard/rg-news" 
-	data-widget-id="296722620433440769"
->
-	Tweets from @registerguard/rg-news
-</a>
-```
-
-### Search:
-
-```html
-<a 
-	class="twitter-timeline" 
-	href="https://twitter.com/search?q=%23registerguard" 
-	data-widget-id="347514528235397122"
->
-	Tweets about "#registerguard"
-</a>
-```
-
-Note that the value of `data-widget-id` is the code that determines the **default** widget category.
+Note that the value of `data-widget-id` is the same for all widgets **except** for the "search" (see below).
 
 **Important:** It is required to have a `twitter-timeline` class.
 
 ## Attributes
 
-Once you have the above code on a page, then you can tailor the attributes to suit your needs.
+As shown on the demo page, the default widget code can be modified, through the use of HTML attributes, to show different things based on your needs.
 
 ### Standard attributes:
 
@@ -96,7 +50,7 @@ Attribute | Value
 
 ### Overrides:
 
-Once you've embedded the above HTML onto a page, you can then use the following attributes to override the source timeline:
+Depending on your needs, use the below attributes to override the default widget behavior.
 
 #### User:
 
@@ -124,8 +78,4 @@ Attribute | Value
 
 #### Search:
 
-At the present time, it is not possible to override search queries.
-
-## Demo
-
-Check out [live code examples here](http://registerguard.github.io/bulldog/build/files/test/twitter-widgets.html).
+At the present time, it is not possible to override search queries. :(
