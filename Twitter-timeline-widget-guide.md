@@ -15,7 +15,7 @@ The twitter widget HTML requires the below Javascript to run:
 <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
 ```
 
-**IMPORTANT:** Because we use Twitter widgets on a regular basis, I've included a variation of the above Javascript into our templates. This means that **you only need the below HTML in order to get a Twitter widget to work on any of our pages**.
+**IMPORTANT:** Because we use Twitter widgets on a regular basis, I've included a variation of the above Javascript into our templates. This means that **you only need to insert the HTML in order to get a Twitter widget to work on any of our pages**.
 
 ## Example markup
 
