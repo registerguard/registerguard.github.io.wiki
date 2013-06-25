@@ -44,3 +44,9 @@ Some interesting info here:
 `/` starts the search at the machine root and starts working its way down.
 
 ---
+
+Find keyword in file:
+
+```bash
+$ grep -i error /etc/php.ini
+```
