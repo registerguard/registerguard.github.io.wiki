@@ -14,8 +14,6 @@
 
 ## [[NGINX]]
 
-## [[SEO tips & guidelines]]
-
 ## [[Style Guide]]
 
 ## [[Sublime Text 2]]
