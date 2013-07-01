@@ -5,6 +5,7 @@
 * [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
 * [[Links & resources]]
 * [[NGINX]]
+* [[Social sharing links]]
 * [[Style Guide]]
 * [[Sublime Text 2]]
 	* [[ST2: Monokai Theme]]
