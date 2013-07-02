@@ -20,6 +20,7 @@
 	- [I want to reference another repo from my repo ... How can I version control code inside of another repo?](Github-workflow-tips#q-i-want-to-reference-another-repo-from-my-repo--how-can-i-version-control-code-inside-of-another-repo)
 	- [How do I setup Brew (Mac) to be the default Git command/resource?](Github-workflow-tips#q-how-do-i-setup-brew-mac-to-be-the-default-git-commandresource)
 	- [OMG! I've commited sensitive information to my repo/wiki, how can I undo????](Github-workflow-tips#q-omg-ive-commited-sensitive-information-to-my-repowiki-how-can-i-undo)
+	- [How to clone a specific branch?](Github-workflow-tips#q-how-to-clone-a-specific-branch)
 
 ---
 
@@ -432,3 +433,16 @@ What has worked for me:
 The same/more info can be found here:
 
 [how to delete all commit history in github](http://stackoverflow.com/a/13716732/922323)
+
+---
+
+##### Q: How to clone a specific branch?
+
+**A:** If you have `git` >= `1.7.10`:
+
+```bash
+$ git clone -b mybranch --single-branch git://sub.domain.com/repo.git
+```
+
+[stackoverflow: Clone only one branch](http://stackoverflow.com/a/14930421/922323)
+
