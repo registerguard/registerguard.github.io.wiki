@@ -191,7 +191,14 @@ $ cd repo
 $ git checkout --orphan gh-pages
 Switched to a new branch 'gh-pages'
 $ git rm -rf .
-# Add your files.
+# Add your files, for example:
+$ git add *
+$ git add .gitattributes
+$ git add .gitignore
+# ... or whatever else needs to be added.
+# Check status:
+$ git status
+# Once you're ready to commit:
 $ git commit -a -m 'Hello world!'
 $ git push origin gh-pages
 ```
