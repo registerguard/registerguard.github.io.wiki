@@ -180,4 +180,41 @@ I stopped Apache and MySQL and restarted my computer.
 
 ---
 
+**PROBLEM:** Setting up a `<VirtualHost>` on an existing OS folder, like `~/Documents/Dropbox/`, gives me:
+
+> **Access forbidden!**
+> You don't have permission to access the requested directory. There is either no index document or the directory is read-protected.
+
+**SOLUTION:** Easy! Just change the default `httpd` User/Group.
+
+For me, I just modified the existing code in `/Applications/XAMPP/xamppfiles/etc/httpd.conf`.
+
+```apache
+<IfModule !mpm_winnt_module>
+<IfModule !mpm_netware_module>
+#
+# If you wish httpd to run as a different user or group, you must run
+# httpd as root initially and it will switch.  
+#
+# User/Group: The name (or #number) of the user/group to run httpd as.
+# It is usually good practice to create a dedicated user and group for
+# running httpd, as with most system services.
+#
+# Default values:
+#User nobody
+#Group nogroup
+#
+# My values:
+User mhulse
+Group staff
+</IfModule>
+</IfModule>
+```
+
+... where `mhulse` is my user and `staff` is the group used on my machine.
+
+Don't forget to stop/start Apache.
+
+---
+
 That's all folks!
