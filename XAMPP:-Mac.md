@@ -215,6 +215,8 @@ Group staff
 
 Don't forget to stop/start Apache.
 
+[Change XAMPP's htdocs web root folder to another one](http://askubuntu.com/a/221593)
+
 ---
 
 That's all folks!
