@@ -149,6 +149,10 @@ Now, start-up (or restart) Apache via XAMPP control panel, open a browser and vi
 http://git.local
 ```
 
+Here's a good blog post on this topic:
+
+[Configuring VirtualHosts in XAMPP on Mac](http://f6design.com/journal/2012/03/11/configuring-virtualhosts-in-xampp-on-mac/)
+
 ---
 
 ### Problems:
