@@ -31,13 +31,13 @@ Now, comment-out the existing virtual host containers and add:
 </VirtualHost>
 
 <VirtualHost *:80>
-    DocumentRoot "/Volumes/storage/Users/USERNAME/github"
+    DocumentRoot "/xxx/USERNAME/github"
     ServerName git.local
     ServerAlias www.git.local 
     ErrorLog "logs/git.local-error.log"
     CustomLog "logs/git.local-access.log" combined
     DirectoryIndex index.html
-    <Directory "/Volumes/storage/Users/USERNAME/github">
+    <Directory "/xxx/USERNAME/github">
         IndexOptions +FancyIndexing NameWidth=*
         Options Includes FollowSymLinks Indexes
         AllowOverride All
@@ -109,13 +109,13 @@ NameVirtualHost *:80
 </VirtualHost>
 
 <VirtualHost *:80>
-    DocumentRoot "/Volumes/storage/Users/USERNAME/github"
+    DocumentRoot "/xxx/USERNAME/github"
     ServerName git.local
     ServerAlias www.git.local 
     ErrorLog "logs/git.local-error.log"
     CustomLog "logs/git.local-access.log" combined
     DirectoryIndex index.html
-    <Directory "/Volumes/storage/Users/USERNAME/github">
+    <Directory "/xxx/USERNAME/github">
         IndexOptions +FancyIndexing NameWidth=*
         Options Includes FollowSymLinks Indexes
         AllowOverride All
