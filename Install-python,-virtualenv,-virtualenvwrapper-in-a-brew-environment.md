@@ -48,7 +48,7 @@ $ mkvirtualenv foo
 
 Keep running `pip uninstall foo` until is says `Cannot uninstall requirement foo, not installed`
 
-Keep running `brew remove foo` until it says 
+Keep running `brew remove foo` until it says there is no keg named foo.
 
 ---
 
