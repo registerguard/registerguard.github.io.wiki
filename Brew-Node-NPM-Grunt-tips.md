@@ -2,6 +2,7 @@ Get Homebrew version:
 
 ```bash
 $ brew --version
+0.9.4
 ```
 
 ---
