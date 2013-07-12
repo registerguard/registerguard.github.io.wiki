@@ -44,6 +44,12 @@ $ mkvirtualenv foo
 (foo)$ pip install -r requirements.txt
 ```
 
+##Beware multiple installs of packages!
+
+Keep running `pip uninstall foo` until is says `Cannot uninstall requirement foo, not installed`
+
+Keep running `brew remove foo` until it says 
+
 ---
 
 ## Micky's version
