@@ -5,3 +5,4 @@
 * [Adding and Removing Tags on GitHub](http://wptheming.com/2011/04/add-remove-github-tags/)
 * [git ready » tagging](http://gitready.com/beginner/2009/02/03/tagging.html)
 * [The Perfect Workflow, with Git, GitHub, and SSH](http://net.tutsplus.com/tutorials/other/the-perfect-workflow-with-git-github-and-ssh/)
+* [Detached HEAD issue, not to be confused with decapitation](http://stackoverflow.com/questions/5772192/git-how-can-i-reconcile-detached-head-with-master-origin/5772882#5772882)
