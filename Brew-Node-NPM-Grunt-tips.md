@@ -1,3 +1,11 @@
+Get Homebrew version:
+
+```bash
+$ brew --version
+```
+
+---
+
 Dependencies:
 
 - Terminal must be set to `/usr/bin/login` rather than `/bin/bash/` or another login shell
