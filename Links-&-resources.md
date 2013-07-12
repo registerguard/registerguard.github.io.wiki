@@ -6,3 +6,4 @@
 * [git ready » tagging](http://gitready.com/beginner/2009/02/03/tagging.html)
 * [The Perfect Workflow, with Git, GitHub, and SSH](http://net.tutsplus.com/tutorials/other/the-perfect-workflow-with-git-github-and-ssh/)
 * [Detached HEAD issue, not to be confused with decapitation](http://stackoverflow.com/questions/5772192/git-how-can-i-reconcile-detached-head-with-master-origin/5772882#5772882)
+* [Markdown Editor for Windows](https://markdownpad.com/) - similar to Mou
