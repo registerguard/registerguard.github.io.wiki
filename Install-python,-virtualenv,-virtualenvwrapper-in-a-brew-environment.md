@@ -16,42 +16,12 @@ $ pip install virtualenv
 $ pip install virtualenvwrapper
 
 ```
-
-```bash
-$ brew install python
-$ brew info python
- ... 
-Distribute and Pip have been installed. To update them
-  pip install --upgrade distribute
-  pip install --upgrade pip
- ... 
-```
-
-```bash
-$ pip install virtualenv
-$ pip install virtualenvwrapper
 ~~$ source /usr/local/share/python/virtualenvwrapper.sh~~
 $ source /usr/local/bin/virtualenvwrapper.sh
-```
-Helpful page: http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/
 
 ---
 
-**Note:** Had to comment out references to the pre-brew virtualenv/virtualenvwrapper in my `.profile`, otherwise the `$ source /usr/local/share/python/virtualenvwrapper.sh` above doesn't do anything:
-
-```bash
-# export PATH=/opt/local/bin:/opt/local/sbin:/opt/local/lib/postgresql90/bin:$PATH
-# export PYTHONPATH=/opt/local/bin/python:$PYTHONPATH
-# export PIP_RESPECT_VIRTUALENV=true
-# export WORKON_HOME=~/virtualenvs
-# export VIRTUALENVWRAPPER_VIRTUALENV=virtualenv-2.7
-```
-
-**Also, an odd thing:** Keep having to run the `source` bit above to get virtualenvwrapper to work.
-
----
-
-So now I can:
+So now you can:
 ```bash
 $ mkvirtualenv foo
 ```
