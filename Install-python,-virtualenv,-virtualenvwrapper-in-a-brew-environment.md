@@ -2,21 +2,24 @@ What we did to get a clean install of python, virtualenv and virtualenvwrapper:
 
 ```bash
 $ pip uninstall virtualenvwrapper
-# And again, until it says there are no virtualenvwrappers installed
+# And again, until it says there are no virtualenvwrappers installed ... 
 $ pip uninstall virtualenvwrapper
 $ pip uninstall virtualenv
-# And again, until it says there are no virtualenvs installed
+# And again, until it says there are no virtualenvs installed ... 
 $ pip uninstall virtualenv
 $ brew remove python
-# And again, until it says there're no pythons installed
+# And again, until it says there're no pythons installed ... 
 $ brew remove python
 # Now, we build it back up ... 
 $ brew install python
 $ pip install virtualenv
 $ pip install virtualenvwrapper
-
 ```
+
+Note that the location of virtualenvwrapper has moved:
+
 ~~$ source /usr/local/share/python/virtualenvwrapper.sh~~
+
 $ source /usr/local/bin/virtualenvwrapper.sh
 
 ---
@@ -33,12 +36,6 @@ $ mkvirtualenv foo
 (foo)$ cd django_obit_desk2
 (foo)$ pip install -r requirements.txt
 ```
-
-##Beware multiple installs of packages!
-
-Keep running `pip uninstall foo` until is says `Cannot uninstall requirement foo, not installed`
-
-Keep running `brew remove foo` until it says there is no keg named foo.
 
 ---
 
