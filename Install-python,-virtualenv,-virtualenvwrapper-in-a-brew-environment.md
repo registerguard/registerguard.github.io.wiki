@@ -11,7 +11,8 @@ Distribute and Pip have been installed. To update them
 ```bash
 $ pip install virtualenv
 $ pip install virtualenvwrapper
-$ source /usr/local/share/python/virtualenvwrapper.sh
+~~$ source /usr/local/share/python/virtualenvwrapper.sh~~
+$ source /usr/local/bin/virtualenvwrapper.sh
 ```
 Helpful page: http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/
 
