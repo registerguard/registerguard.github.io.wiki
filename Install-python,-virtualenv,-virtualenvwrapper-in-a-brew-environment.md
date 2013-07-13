@@ -2,11 +2,18 @@ What we did to get a clean install of python, virtualenv and virtualenvwrapper:
 
 ```bash
 $ pip uninstall virtualenvwrapper
+# And again, until it says there are no virtualenvwrappers installed
 $ pip uninstall virtualenvwrapper
 $ pip uninstall virtualenv
+# And again, until it says there are no virtualenvs installed
 $ pip uninstall virtualenv
 $ brew remove python
+# And again, until it says there're no pythons installed
 $ brew remove python
+$ brew install python
+$ pip install virtualenv
+$ pip install virtualenvwrapper
+
 ```
 
 ```bash
