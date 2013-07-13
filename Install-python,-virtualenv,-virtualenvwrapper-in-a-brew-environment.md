@@ -16,7 +16,7 @@ $ pip install virtualenv
 $ pip install virtualenvwrapper
 ```
 
-Note that the location of virtualenvwrapper has moved:
+Note that `virtualenvwrapper.sh` has moved:
 
 ~~$ source /usr/local/share/python/virtualenvwrapper.sh~~
 
