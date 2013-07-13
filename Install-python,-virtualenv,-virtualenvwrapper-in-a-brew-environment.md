@@ -17,6 +17,7 @@ $ pip install virtualenvwrapper
 
 ```
 ~~$ source /usr/local/share/python/virtualenvwrapper.sh~~
+
 $ source /usr/local/bin/virtualenvwrapper.sh
 
 ---
