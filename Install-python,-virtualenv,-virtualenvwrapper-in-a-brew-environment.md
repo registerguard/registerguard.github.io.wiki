@@ -22,7 +22,7 @@ Note that `virtualenvwrapper.sh` has moved:
 
 $ source /usr/local/bin/virtualenvwrapper.sh
 
----
+See https://virtualenvwrapper.readthedocs.org/en/latest/install.html?highlight=workon_home#shell-startup-file for shell setup details.
 
 So now you can:
 ```bash
