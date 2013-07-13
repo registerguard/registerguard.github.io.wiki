@@ -1,3 +1,5 @@
+What we did to get a clean install of python, virtualenv and virtualenvwrapper
+
 ```bash
 $ brew install python
 $ brew info python
