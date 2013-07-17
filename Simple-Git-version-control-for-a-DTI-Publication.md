@@ -76,7 +76,7 @@
 		* √ "Cloak files ending with:" and add: `.git` `.gitattributes` `.gitignore` `.md` (this makes it so Dreamweaver doesn't sync these files to the remote).
 	1. Next, edit the "Local Site Folder" field and point it to:
 
-		```
+		```txt
 		C:\Users\Administrator\Documents\GitHub\rg\
 		```
 
