@@ -61,8 +61,8 @@
 	
 	Contents of the two dot files:
 	
-	* <https://github.com/registerguard/gh-boiler/blob/master/.gitattributes>
-	* <https://github.com/registerguard/gh-boiler/blob/master/.gitignore>
+		* <https://github.com/registerguard/gh-boiler/blob/master/.gitattributes>
+		* <https://github.com/registerguard/gh-boiler/blob/master/.gitignore>
 
 	Put anything in the `README.md` you want, and don't forget to have fun using GitHub flavored MarkDown:
 
