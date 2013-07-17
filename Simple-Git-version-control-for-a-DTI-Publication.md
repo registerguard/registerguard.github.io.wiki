@@ -111,4 +111,4 @@
 	* I make it a point to synchronize GitHub files before I start work in Dreamweaver.
 	* I do a Dreamweaver "sync" before editing any files for the day. I do another sync at the end of the day.
 	* At the end of the day, I push all of my day's changes to GitHub.
-1. Sync Dreamweaver's `_notes` folders and files? Good question! I'm contemplating on adding `_notes` and `_notes/*` to my `.gitignore` file. After all, are the `_notes` files really needed for anything?
+1. Sync Dreamweaver's `_notes` folders and files? Good question! I'm contemplating on adding `_notes` and `_notes/*` to my `.gitignore` file. After all, are the `_notes` files really needed for anything mission critical?
