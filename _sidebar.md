@@ -6,6 +6,7 @@
 * [[Links & resources]]
 * [[NGINX]]
 * [[Social sharing links]]
+* [[Simple Git version control for a DTI Publication]]
 * [[Style Guide]]
 * [[Sublime Text 2]]
 	* [[ST2: Monokai Theme]]

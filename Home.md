@@ -14,6 +14,8 @@
 
 ## [[NGINX]]
 
+## [[Simple Git version control for a DTI Publication]]
+
 ## [[Social sharing links]]
 
 ## [[Style Guide]]
