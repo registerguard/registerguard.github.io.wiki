@@ -1,3 +1,5 @@
+### ... in 10 easy steps:
+
 1. **Create GitHub personal account.**
 
 	<https://github.com/>
@@ -29,74 +31,84 @@
 	<https://help.github.com/articles/create-a-repo>
 
 	1. Name it (I gave it the same name as our publication).
-
 	1. Add a description.
-
 	1. Make it private.
 
 	I typically don't initialize the repository with a `README` as I have my own set of boilerplate files I like to grab from:
 
 	<https://github.com/registerguard/gh-boiler>
 
-1. **Clone the newly created repository onto your local computer.**
+1. **Hot cloning action.**
+
+	Clone the newly created repository onto your local computer.
 
 	1. Open GitHub for Windows
 	1. Find the repository in list of repositories and click on the blue link that says "clone" (if this is your first time using GitHub then there should only be one repository to clone).
-	
-	By default, GitHub for Windows will put cloned repos in a "GitHub" folder in your documents folder.
-	
-	Example: `~/Documents/GitHub/rg/`
-	
-	... where "rg" is the name of our publication, and repository.
+
+		By default, GitHub for Windows will put cloned repos in a "GitHub" folder in your documents folder.
+
+		Example: `~/Documents/GitHub/rg/`
+
+		... where "rg" is the name of our publication, and repository.
 
 	1. Minimize GitHub for Windows.
 
-7.
+1. **Boilerplate files.**
 
-Add boilerplate files to your local repository folder.
+	Add boilerplate files to your local repository folder.
 
-In my case, I created a .gitattributes, .gitignore and README.md file.
+	In my case, I created a `.gitattributes`, `.gitignore` and `README.md` file.
+	
+	Contents of the two dot files:
+	
+	* <https://github.com/registerguard/gh-boiler/blob/master/.gitattributes>
+	* <https://github.com/registerguard/gh-boiler/blob/master/.gitignore>
 
-Contents of the two dot files:
+	Put anything in the `README.md` you want, and don't forget to have fun using GitHub flavored MarkDown:
 
-<https://github.com/registerguard/gh-boiler/blob/master/.gitattributes>
-<https://github.com/registerguard/gh-boiler/blob/master/.gitignore>
+	<https://help.github.com/articles/github-flavored-markdown>
 
-Put anything in the README.md you want and have fun using GitHub flavored MarkDown:
+1. **Update Dreamweaver site.**
 
-<https://help.github.com/articles/github-flavored-markdown>
+	In Dreamweaver, edit your publication's site definition:
 
-8.
+	1. In the "Site Setup" dialog, Go to "Advanced Settings" and turn on "Cloaking":
 
-In Dreamweaver, edit your publication's site definition.
+		- [X] "Enable Cloaking"
+		- [X] "Cloak files ending with:" and add: `.git` `.gitattributes` `.gitignore` `.md` (this makes it so Dreamweaver doesn't sync these files to the remote).
 
-In the "Site Setup" dialog, Go to "Advanced Settings" and turn on "Cloaking":
+	1. Next, edit the "Local Site Folder" field and point it to:
 
-* Check "Enable Cloaking"
-* Check "Cloak files ending with:".
+		```
+		C:\Users\Administrator\Documents\GitHub\rg\
+		```
 
-... and add these to the list:
+1. **Get files.**
 
-.git .gitattributes .gitignore .md
+	Now that your local site is pointing to the new repo, in the Dreamweaver local file view, click the publication folder and then click the green arrow "Get files from remote" button.
 
-Next, edit the "Local Site Folder" field and point it to:
+	Download your entire publication.
 
-C:\Users\Administrator\Documents\GitHub\rg\
+	Wait for the download to complete.
 
-9.
+1. **First GitHub commit.**
 
-Now that your local site is pointing to the new repo, in the Dreamweaver local file view, click the publication folder and then click the green arrow "Get files from remote" button.
+	Minimize Dreamweaver and go back to (or open) GitHub for Windows.
 
-Download your entire publication.
+	1. If you are not already viewing your repo's "detail" view, from the main window's "repositories" view, click on the blue arrow for you publication's repository.
+	1. Once you are in the repository's "detail" view, you should see a yellow box that says "uncommitted changes" (in this case, because it's the first time you've committed anything, your whole site should need to be committed). Type-in a "commit message" (because I'm a complete nerd, I like to type "Hello world!" for first time commits).
+	1. Click the small gray "**publish**" link/button.
+	1. Wait for the "**publish**" link to change to "**√ in sync**".
 
-Wait for the download to complete.
+	**That's it!** Visit your publication's repository on the net:
+	
+	<https://github.com/USER-OR-ORGANIZATION-NAME/REPO-NAME>
 
-10.
+### Some tips:
 
-Minimize Dreamweaver and open up GitHub for Windows.
-
-From the repositories view, click on the blue arrow for you publication's repository.
-
-From there, you should see a yellow box that says "uncommitted changes" (in this case, because it's the first time you've committed anything, your whole site should need to be committed).
-
-Type-in
+1. Now that you have your site in version control, you can edit it using your normal DTI workflow. At the end of the day, I like to sync my DW site and commit the latest changes to GitHub.
+1. Alternatively, you can use GitHub for Windows to commit changes throughout the day and then do a GitHub sync at end of day.
+1. At The Register-Guard, we have two or three people that edit edit Dreamweaver publication files and my computer is the only machine setup with GitHub version control. In order to maintain a hassle-free workflow, I follow these simple guidelines:
+	* I make it a point to synchronize GitHub files before I start work in Dreamweaver.
+	* I do a Dreamweaver "sync" before editing any files for the day. I do another sync at the end of the day.
+	* At the end of the day, I push all of my day's changes to GitHub.
