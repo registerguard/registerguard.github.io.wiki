@@ -71,9 +71,9 @@
 
 	In Dreamweaver, edit your publication's site definition:
 
-	1. In the "Site Setup" dialog, Go to "Advanced Settings" and turn on "Cloaking":
+	1. **IMPORTANT STEP:** In the "Site Setup" dialog, Go to "Advanced Settings" and turn on "Cloaking":
 		* √ "Enable Cloaking"
-		* √ "Cloak files ending with:" and add: `.git` `.gitattributes` `.gitignore` `.md` (this makes it so Dreamweaver doesn't sync these files to the remote).
+		* √ "Cloak files ending with:", and add these file/folder types: `.git` `.gitattributes` `.gitignore` `.md` (this makes it so Dreamweaver doesn't sync these files to the remote).
 	1. Next, edit the "Local Site Folder" field and point it to:
 
 		```txt
@@ -82,11 +82,11 @@
 
 1. **Get files.**
 
-	Now that your local site is pointing to the new repo, in the Dreamweaver local file view, click the publication folder and then click the green arrow "Get files from remote" button.
+	Now that your local site is pointing to the new repo:
 
-	Download your entire publication.
-
-	Wait for the download to complete.
+	1. In the Dreamweaver local file view, click the publication folder and then click the green arrow "Get files from remote" button.
+	1. Download your entire publication.
+	1. Wait for the download to complete.
 
 1. **First GitHub commit.**
 
