@@ -92,8 +92,8 @@
 
 	Minimize Dreamweaver and go back to (or open) GitHub for Windows.
 
-	1. If you are not already viewing your repo's "detail" view, from the main window's "repositories" view, click on the blue arrow for you publication's repository.
-	1. Once you are in the repository's "detail" view, you should see a yellow box that says "uncommitted changes" (in this case, because it's the first time you've committed anything, your whole site should need to be committed). Type-in a "commit message" (because I'm a complete nerd, I like to type "Hello world!" for first time commits).
+	1. If you are not already viewing your repo's "detail" view, then from the main window's "repositories" view click on the blue arrow for you publication's repository ...
+	1. ... once you are in the repository's "detail" view, you should see a yellow box that says "uncommitted changes" (in this case, because it's the first time you've committed anything, your whole site should need to be committed). Type-in a "commit message" (because I'm a complete nerd, I like to type "Hello world!" for first time commits).
 	1. Click the small gray "<b>publish</b>" link/button.
 	1. Wait for the "<b>publish</b>" link to change to "<b>√ in sync</b>".
 
