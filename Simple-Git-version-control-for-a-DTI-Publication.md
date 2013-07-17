@@ -58,14 +58,13 @@
 	Add boilerplate files to your local repository folder.
 
 	In my case, I created a `.gitattributes`, `.gitignore` and `README.md` file.
-	
+
 	Contents of the two dot files:
+	1. https://github.com/registerguard/gh-boiler/blob/master/.gitattributes
+	1. https://github.com/registerguard/gh-boiler/blob/master/.gitignore
 	
-		* <https://github.com/registerguard/gh-boiler/blob/master/.gitattributes>
-		* <https://github.com/registerguard/gh-boiler/blob/master/.gitignore>
-
 	Put anything in the `README.md` you want, and don't forget to have fun using GitHub flavored MarkDown:
-
+	
 	<https://help.github.com/articles/github-flavored-markdown>
 
 1. **Update Dreamweaver site.**
@@ -73,10 +72,8 @@
 	In Dreamweaver, edit your publication's site definition:
 
 	1. In the "Site Setup" dialog, Go to "Advanced Settings" and turn on "Cloaking":
-
-		- [X] "Enable Cloaking"
-		- [X] "Cloak files ending with:" and add: `.git` `.gitattributes` `.gitignore` `.md` (this makes it so Dreamweaver doesn't sync these files to the remote).
-
+		* √ "Enable Cloaking"
+		* √ "Cloak files ending with:" and add: `.git` `.gitattributes` `.gitignore` `.md` (this makes it so Dreamweaver doesn't sync these files to the remote).
 	1. Next, edit the "Local Site Folder" field and point it to:
 
 		```
