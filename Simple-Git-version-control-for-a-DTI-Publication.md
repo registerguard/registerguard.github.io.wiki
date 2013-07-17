@@ -73,7 +73,7 @@
 
 	1. **IMPORTANT STEP:** In the "Site Setup" dialog, Go to "Advanced Settings" and turn on "Cloaking":
 		* √ "Enable Cloaking"
-		* √ "Cloak files ending with:", and add these file/folder types: `.git` `.gitattributes` `.gitignore` `.md` (this makes it so Dreamweaver doesn't sync these files to the remote).
+		* √ "Cloak files ending with:", and add these file/folder types: `.git` `.gitattributes` `.gitignore` `.md` (this makes it so the DTI Dreamweaver plugin doesn't sync these files to the remote).
 	1. Next, edit the "Local Site Folder" field and point it to:
 
 		```txt
