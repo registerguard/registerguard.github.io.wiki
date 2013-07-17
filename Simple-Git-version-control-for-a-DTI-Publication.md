@@ -101,6 +101,8 @@
 	
 	<https://github.com/USER-OR-ORGANIZATION-NAME/REPO-NAME>
 
+---
+
 ### Some tips:
 
 1. Now that you have your site in version control, you can edit it using your normal DTI workflow. At the end of the day, I like to sync my DW site and commit the latest changes to GitHub.
