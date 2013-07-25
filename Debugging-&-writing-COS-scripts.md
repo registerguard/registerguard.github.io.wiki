@@ -163,7 +163,7 @@ On your primary Section template, call it like so:
 
 Test the code by adding `?FOO` to the url.
 
-### Argumentless `zwrite` + `$system.OBJ.*`, a real world example:
+### A "real world" example:
 
 On a test page, using my argumentless `zwrite`, I was seeing this output: 
 
