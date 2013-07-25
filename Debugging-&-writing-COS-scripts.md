@@ -32,11 +32,13 @@ When I'm developing COS, I always put this code at the bottom of my test page:
 
 Without any other code on the page, this should be similar to the output you'll see:
 
+```
 %CSPsc=1
 %request=<OBJECT REFERENCE>[1@%CSP.Request]
 %response=<OBJECT REFERENCE>[2@%CSP.Response]
 %session=<OBJECT REFERENCE>[3@%CSP.Session]
 currIO="UTF8"
+```
 
 The above code is extremely useful for when it comes to catching leftover variables (e.g., variables you forgot to `kill`) and/or when there's an error in the code.
 
