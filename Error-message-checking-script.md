@@ -32,3 +32,7 @@ It is run via a crontab on our Caché data server. I run it three times a day. A
 	* The `< /tmp/msgerrs.today` file feeds the body of the message to the email program.
 
 If there were no errors the `msgerrs.today` file is empty and you get a blank email. No news is good news when dealing with error messages.
+
+---
+
+**Important:** On a Solaris system, the log files should be located in `/var/adm/messages`; on a Unix/Linux system, the logs are kept in `/var/logs`. YMMV.
