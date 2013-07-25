@@ -2,6 +2,12 @@
 
 ## [[Brew Node NPM Grunt tips]]
 
+## [[Caché & Lightning]]
+
+* [[Simple Git version control for a DTI Publication]]
+
+--
+
 ## [[Github workflow tips]]
 
 * [[Example GitHub workflow and how to update Git sub modules]]
@@ -13,8 +19,6 @@
 ## [[Links & resources]]
 
 ## [[NGINX]]
-
-## [[Simple Git version control for a DTI Publication]]
 
 ## [[Social sharing links]]
 
