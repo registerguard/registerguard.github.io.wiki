@@ -1,6 +1,6 @@
-## My workflow
-
 It should go without saying, but it's always best to develop and test new code on your test server before bringing over to a production machine.
+
+## My typical workflow
 
 With that said, when I start a new script, I usually create a "test" CSP file and put it in a `/demos` folder at the root of my publication. I like to start fresh scripts in this folder, outside of a defined Lightning "Section", because I can really focus on the code and see the errors that normally are hidden due to the way DTI has setup the system setup to display errors.
 
