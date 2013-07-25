@@ -7,9 +7,18 @@ $ pip uninstall virtualenvwrapper
 $ pip uninstall virtualenv
 # And again, until it says there are no virtualenvs installed ... 
 $ pip uninstall virtualenv
+
+$ brew uninstall python
+# And again, until it says there're no pythons installed ... 
+$ brew uninstall python
+
+*and*
+
+# I've seen 'brew remove ... ' work and 'brew uninstall ... ' do nothing
 $ brew remove python
 # And again, until it says there're no pythons installed ... 
 $ brew remove python
+
 # Now, we build it back up ... 
 $ brew install python
 $ pip install virtualenv
