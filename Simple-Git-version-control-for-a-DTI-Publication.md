@@ -105,6 +105,7 @@
 
 ### Some tips:
 
+1. Discussion: [DTI: Lightning-dev (English) › Tip: Simple Git version control for a DTI Publication](https://groups.google.com/d/topic/dti-lightning/Lxl6jJvD5EE/discussion)
 1. Now that you have your site in version control, you can edit it using your normal DTI workflow. At the end of the day, I like to sync my DW site and commit the latest changes to GitHub.
 1. Alternatively, you can use GitHub for Windows to commit changes throughout the day and then do a GitHub sync at end of day.
 1. At The Register-Guard, we have two or three people that edit edit Dreamweaver publication files and my computer is the only machine setup with GitHub version control. In order to maintain a hassle-free workflow, I follow these simple guidelines:
