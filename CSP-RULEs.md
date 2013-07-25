@@ -14,7 +14,10 @@ A few examples of common CSP RULEs:
 * `<csp:while condition="...">...</csp:while>`
 * `<csp:loop ...>...</csp:loop>`
 
-More on CSP RULEs (tags) [here](http://docs.intersystems.com/cache20131/csp/docbook/DocBook.UI.Page.cls?KEY=RCSP) and [here](http://docs.intersystems.com/cache20131/csp/docbook/DocBook.UI.Page.cls?KEY=GCSP_tagbased).
+More information on CSP RULEs (tags):
+
+* [2013.1: CSP and HTML Tag Reference: Contents](http://docs.intersystems.com/cache20131/csp/docbook/DocBook.UI.Page.cls?KEY=RCSP)
+* [2013.1: Using Caché Server Pages (CSP): Tag-based Development with CSP](http://docs.intersystems.com/cache20131/csp/docbook/DocBook.UI.Page.cls?KEY=GCSP_tagbased)
 
 ## RULE documentation:
 
@@ -74,4 +77,4 @@ I've started a repo with a few examples of RULE patterns:
 
 [Intersystems' Caché: RULE boilerplate and examples.](https://github.com/registerguard/be-excellent)
 
-... I hope to add more examples in the future.
+... I hope to add more examples to that repository in the future.
