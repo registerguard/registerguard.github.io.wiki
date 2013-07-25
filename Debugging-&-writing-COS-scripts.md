@@ -1,10 +1,12 @@
-## My typical code development workflow
+## My workflow
 
-The below information applies to both our test and production servers. It goes without saying, but it's always best to develop and test new code on your test server before bringing over to a production machine.
+It should go without saying, but it's always best to develop and test new code on your test server before bringing over to a production machine.
 
 With that said, when I start a new script, I usually create a "test" CSP file and put it in a `/demos` folder at the root of my publication. I like to start fresh scripts in this folder, outside of a defined Lightning "Section", because I can really focus on the code and see the errors that normally are hidden due to the way DTI has setup the system setup to display errors.
 
-Once I create a new `csp` page, I start simple. I focus on all the small bits and pieces that will eventually make up the larger part of my code. Even if the code isn't for a larger script/project, I still like to use these standalone `csp` pages to test even the smallest bit of code. 
+Once I create a new `csp` page, I start simple. I focus on all the small bits and pieces that will eventually make up the larger part of my code. Even if the code isn't for a larger script/project, I still like to use these standalone `csp` pages to test even the smallest bit of code.
+
+Once I confident that my code is ready for the real world, I'll move it into real templates.
 
 ## Argumentless `zwrite`:
 
