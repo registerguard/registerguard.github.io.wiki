@@ -6,6 +6,15 @@ With that said, when I start a new script, I usually create a "test" CSP file an
 
 Once I create a new `csp` page, I start simple. I focus on all the small bits and pieces that will eventually make up the larger part of my code. Even if the code isn't for a larger script/project, I still like to use these standalone `csp` pages to test even the smallest bit of code.
 
+If I need a `gStory` or `gSection` object, I'll use the `<csp:object ...>` tag. For example:
+
+```
+<csp:object name="gStory" classname="dt.cms.schema.CMSStory" objid="30205958">
+#(gStory)#
+<csp:object name="gSection" classname="dt.cms.schema.Section" objid="50">
+#(gSection)#
+```
+
 Once I confident that my code is ready for the real world, I'll move it into real templates.
 
 ## Argumentless `zwrite`:
@@ -147,7 +156,7 @@ On your primary Section template, call it like so:
 
 Test the code by adding `?FOO` to the url.
 
-### Using an argumentless `zwrite` and `$system.OBJ.*` to track down problematic code ...
+### Argumentless `zwrite` + `$system.OBJ.*` ...
 
 **...  A real world example.**
 
