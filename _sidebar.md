@@ -2,6 +2,7 @@
 * [[Brew Node NPM Grunt tips]]
 * [[Caché & Lightning]]
 	* [[CSP RULEs]]
+	* [[Error message checking script]]
 	* [[Simple Git version control for a DTI Publication]]
 * [[Git & GitHub]]
 	* [[Github workflow tips]]
