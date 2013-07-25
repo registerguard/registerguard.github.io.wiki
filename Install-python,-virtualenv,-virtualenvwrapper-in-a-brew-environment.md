@@ -12,7 +12,7 @@ $ brew uninstall python
 # And again, until it says there're no pythons installed ... 
 $ brew uninstall python
 
-*and*
+*and then do ... *
 
 # I've seen 'brew remove ... ' work and 'brew uninstall ... ' do nothing
 $ brew remove python
