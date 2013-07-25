@@ -72,7 +72,7 @@ The above will dump everything you need to know about the `gStory` object to the
 
 ## Combining `$system.OBJ.*` & argumentless `zwrite`s
 
-Below are a few real-world examples of using `$system.OBJ` and argumentless `zwrite`s in the wild.
+Below are a few examples of using how I use `$system.OBJ` and argumentless `zwrite`s on our system.
 
 ### Using a query string to display helpful debug and object information:
 
