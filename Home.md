@@ -8,7 +8,9 @@
 
 --
 
-## [[Github workflow tips]]
+## [[Git & GitHub]]
+
+* [[Github workflow tips]]
 
 * [[Example GitHub workflow and how to update Git sub modules]]
 
