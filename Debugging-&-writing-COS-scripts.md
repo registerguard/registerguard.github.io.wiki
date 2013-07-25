@@ -2,7 +2,7 @@ It should go without saying, but it's always best to develop and test new code o
 
 ## My typical workflow
 
-With that said, when I start a new script, I usually create a "test" CSP file and put it in a `/demos` folder at the root of my publication. I like to start fresh scripts in this folder, outside of a defined Lightning "Section", because I can really focus on the code and see the errors that normally are hidden due to the way DTI has setup the system setup to display errors.
+With that said, when I start a new script, I usually create a "test" CSP file and put it in a `/demos` folder at the root of my publication. I like to start fresh scripts in this folder, outside of a defined Lightning "Section", because I can really focus on the code and see the errors that normally are hidden due to the way the DTI is setup to suppress errors.
 
 Once I create a new `csp` page, I start simple. I focus on all the small bits and pieces that will eventually make up the larger part of my code. Even if the code isn't for a larger script/project, I still like to use these standalone `csp` pages to test even the smallest bit of code.
 
