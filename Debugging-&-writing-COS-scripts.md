@@ -79,7 +79,7 @@ Example:
 
 The above will dump everything you need to know about the `gStory` object to the CSP page. It's cool! Give it a try. :)
 
-## Combining `$system.OBJ.*` & argumentless `zwrite`s
+## `$system.OBJ.*` + argumentless `zwrite`
 
 Below are a few examples of using how I use `$system.OBJ` and argumentless `zwrite`s on our system.
 
@@ -156,9 +156,7 @@ On your primary Section template, call it like so:
 
 Test the code by adding `?FOO` to the url.
 
-### Argumentless `zwrite` + `$system.OBJ.*` ...
-
-**...  A real world example.**
+### Argumentless `zwrite` + `$system.OBJ.*`, a real world example:
 
 On a test page, using my argumentless `zwrite`, I was seeing this output: 
 
