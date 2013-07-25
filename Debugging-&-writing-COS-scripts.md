@@ -1,5 +1,12 @@
 It should go without saying, but it's always best to develop and test new code on your test server before bringing over to a production machine.
 
+## Google Groups
+
+I always recommend searching/using the below Google groups if you have questions about Caché/COS/CSP/Lightning:
+
+1. [Caché, Ensemble, DeepSee](https://groups.google.com/forum/#!forum/intersystems-public-cache)
+1. [DTI: Lightning-dev (English)](https://groups.google.com/forum/#!forum/dti-lightning)
+
 ## My typical workflow
 
 With that said, when I start a new script, I usually create a "test" CSP file and put it in a `/demos` folder at the root of my publication. I like to start fresh scripts in this folder, outside of a defined Lightning "Section", because I can really focus on the code and see the errors that normally are hidden due to the way the DTI is setup to suppress errors.
