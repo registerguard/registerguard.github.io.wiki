@@ -36,7 +36,7 @@ Here's a few that I find interesting (we're on 2009.1 system):
 
 Really, just poke around the SMP and [read the docs](http://docs.intersystems.com/cache20131/csp/docbook/DocBook.UI.Page.cls?KEY=SETSysAdmin). You'll find a ton of really useful and interesting information in this area of your system.
 
-### Journal logs
+### More on Journal logs
 
 When view journal logs ([Home] > [Journals] > [View Journal]), here's a few tips:
 
