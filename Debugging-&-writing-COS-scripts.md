@@ -206,9 +206,7 @@ Let's parse `%objlasterror` even further (obviously, you'll want to make sure `%
 
 Output:
 
-```
-ERROR #5809: Object to Load not found
-```
+> ERROR #5809: Object to Load not found
 
 Ok, now we're getting somewhere.
 
