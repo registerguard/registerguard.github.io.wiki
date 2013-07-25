@@ -34,8 +34,11 @@
 
 ## [[Unix tips & stuff]]
 
-## [[XAMPP: Mac]]
+## [[XAMPP]]
 
-## [[XAMPP: Windows]]
+* [[XAMPP: Mac]]
+* [[XAMPP: Windows]]
+
+--
 
 ## [[Useful-Software-Programs]]
