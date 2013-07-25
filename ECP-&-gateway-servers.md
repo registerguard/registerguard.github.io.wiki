@@ -1,7 +1,7 @@
 For a broad brush look at a server's load average, logon to your gateway server and run:
 
 ```
-$ updtime
+$ uptime
 ```
 
 To see load:
