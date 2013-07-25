@@ -15,7 +15,7 @@ Once I create a new `csp` page, I start simple. I focus on all the small bits an
 
 If I need a `gStory` or `gSection` object, I'll use the `<csp:object ...>` tag. For example:
 
-```
+```html
 <csp:object name="gStory" classname="dt.cms.schema.CMSStory" objid="30205958">
 #(gStory)#
 <csp:object name="gSection" classname="dt.cms.schema.Section" objid="50">
@@ -28,7 +28,7 @@ Once I confident that my code is ready for the real world, I'll move it into rea
 
 When I'm developing COS, I always put this code at the bottom of my test page:
 
-```
+```html
 <script language="cache" runat="server">
 	
 	; Debug:
@@ -50,7 +50,7 @@ When I'm developing COS, I always put this code at the bottom of my test page:
 
 Without any other code on the page, this should be similar to the output you'll see:
 
-```
+```text
 %CSPsc=1
 %request=<OBJECT REFERENCE>[1@%CSP.Request]
 %response=<OBJECT REFERENCE>[2@%CSP.Response]
@@ -78,7 +78,7 @@ One extremely useful bit of code is the [`Dump()` method](http://docs.intersyste
 
 Example:
 
-```
+```html
 <pre>
 #[ do $system.OBJ.Dump(gStory) ]#
 </pre>
@@ -94,7 +94,7 @@ Below are a few examples of using how I use `$system.OBJ` and argumentless `zwri
 
 Put this code into a CSP file:
 
-```
+```html
 <csp:if condition='$data(%request.Data("FOO", 1))'>
 	
 	<hr>
@@ -157,7 +157,7 @@ Put this code into a CSP file:
 
 On your primary Section template, call it like so:
 
-```
+```html
 <dti:file:include base="assets" file="/includes/FOO.csp" />
 ```
 
@@ -167,7 +167,7 @@ Test the code by adding `?FOO` to the url.
 
 On a test page, using my argumentless `zwrite`, I was seeing this output: 
 
-```
+```text
 %CSPsc=1
 %ROWCOUNT=1
 %ROWID=16108
@@ -186,13 +186,13 @@ Yah, not very helpful.
 
 Let's see if this helps:
 
-```
+```html
 <pre>#[ do $system.OBJ.Dump(%objlasterror) ]#</pre>
 ```
 
 Output:
 
-```
+```text
 '0 ;   ±         - %LoadData+13^dt.cms.seo.DefaultNaming.1:CMS' is not an oref value.
 ```
 
@@ -200,7 +200,7 @@ Not much more helpful, but at least it gave me a little more info.
 
 Let's parse `%objlasterror` even further (obviously, you'll want to make sure `%objlasterror` is an object and exists before dumping it):
 
-```
+```html
 <pre>#[ do $System.OBJ.DisplayError(%objlasterror) ]#</pre>
 ```
 
@@ -226,7 +226,7 @@ I've kinda hit a dead end here.
 
 Going back to the original error message:
 
-```
+```text
 %objlasterror="0 ;�-%LoadData+13^dt.cms.seo.DefaultNaming.1:CMS"
 ```
 
@@ -234,13 +234,13 @@ Not knowing which bit of code was causing this error, I started commenting out b
 
 I soon discovered that the problem was originating from this code:
 
-```
+```text
 story.getLink(section, layout)
 ```
 
 From there, in order to rule out all other code, I pulled the link code from `getLink()` method and tested it on a page all by itself:
 
-```
+```text
 set link = ##class(dt.cms.support.StoryLink).%New()
 do link.init(gStory, gStory.homeSectionID, gStory.defaultFullLayout)
 w link
@@ -260,8 +260,8 @@ select * from dt_cms_seo.DefaultNaming;
 
 When executing the above query I get:
 
-```
- 19:02:51  [SELECT - 0 row(s), 0.002 secs]  Empty result set fetched
+```text
+19:02:51  [SELECT - 0 row(s), 0.002 secs]  Empty result set fetched
 ... 1 statement(s) executed, 0 row(s) affected, exec/fetch time: 0.002/0.000 sec  [0 successful, 1 warnings, 0 errors]
 ```
 
