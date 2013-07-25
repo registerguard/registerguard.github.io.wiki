@@ -1,13 +1,13 @@
 For a broad brush look at a server's load average, logon to your gateway server and run:
 
 ```
-$ uptime
+uptime
 ```
 
 To see load:
 
 ```bash
-$ prstat - a
+prstat - a
 ```
 
 Or, on a unix system:
