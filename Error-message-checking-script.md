@@ -31,7 +31,7 @@ It is run via a crontab on our Caché data server. I run it three times a day. A
 	* The "To:" is handled by the space separated email addresses.
 	* The `< /tmp/msgerrs.today` file feeds the body of the message to the email program.
 
-If there were no errors the `msgerrs.today` file is empty and you get a blank email. No news is good news when dealing with error messages.
+If there were no errors the `msgerrs.today` file is empty and you get a blank email. **No news is good news when dealing with error messages.**
 
 ---
 
