@@ -68,9 +68,9 @@ External links:
 
 ## `$system.OBJ.*`
 
-I love some of the `%SYSTEM.OBJ` methods.
+I love me some `%SYSTEM.OBJ` methods.
 
-First things first, here's the `%SYSTEM.OBJ` Class docs:
+Here's the `%SYSTEM.OBJ` Class docs:
 
 * [2013.1: Class Reference: %SYSTEM.OBJ](http://docs.intersystems.com/cache20131/csp/documatic/%25CSP.Documatic.cls?APP=1&LIBRARY=%25SYS&CLASSNAME=%25SYSTEM.OBJ)
 
