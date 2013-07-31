@@ -28,7 +28,7 @@ Here's a few that I find interesting (we're on 2009.1 system):
 
 2. **Operations:** System operation tasks.
 	* **System Logs:** View activity and error logs.
-		* **View Application Error Log:** Namespaces that contain application errors
+		* **View Application Error Log:** Namespaces that contain application errors.
 		* **View Console Log:** Lots of cryptically good information can be found here.
 		* **View xDBC Error Log:** Namespaces contain ODBC or JDBC errors.
 	* **Journals:** View system journal information.
