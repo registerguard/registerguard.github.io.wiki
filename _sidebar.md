@@ -6,6 +6,7 @@
 	* [[ECP & gateway servers]]
 	* [[Error message checking script]]
 	* [[Simple Git version control for a DTI Publication]]
+	* [[System Management Portal (SMP)]]
 * [[Git & GitHub]]
 	* [[Github workflow tips]]
 	* [[Example GitHub workflow and how to update Git sub modules]]
