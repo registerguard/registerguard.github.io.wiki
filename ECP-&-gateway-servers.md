@@ -5,7 +5,7 @@ For a broad brush look at a server's load average, logon to your gateway server 
  11:57pm up 44 mins(s), 2 users, load average: 0.08, 0.13, 0.14
 ```
 
-**Note:** Look at load average section; if the set of three numbers are at, or above, the `3`, `4`, or `5` average, then you're servers are probably in trouble and it's probably time for a restart.
+**Note:** Look at load average section; if the set of three numbers are at, or above, the `3`, `4`, or `5` average, then you're server(s) are having issues it's probably time for a restart.
 
 The load average numbers can be translated to: `[1 minute load average]`, `[5 minute load average]`, `[15 minute load average]`
 
