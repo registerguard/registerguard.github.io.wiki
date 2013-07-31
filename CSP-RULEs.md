@@ -19,7 +19,7 @@ More information on CSP RULEs (tags):
 * [2013.1: CSP and HTML Tag Reference: Contents](http://docs.intersystems.com/cache20131/csp/docbook/DocBook.UI.Page.cls?KEY=RCSP)
 * [2013.1: Using Caché Server Pages (CSP): Tag-based Development with CSP](http://docs.intersystems.com/cache20131/csp/docbook/DocBook.UI.Page.cls?KEY=GCSP_tagbased)
 
-## RULE documentation:
+## Local RULE documentation:
 
 In Lightning:
 
