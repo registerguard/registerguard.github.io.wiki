@@ -19,7 +19,7 @@ The twitter widget HTML requires the below Javascript to run:
 
 ## Example markup
 
-At this time, there's one widget (with a label of **[Tweets by The Register-Guard (@registerguard)](https://twitter.com/settings/widgets)**) which can be used for all of our widget needs except for "search" widgets.
+At this time, there's one widget (with a label of **[Tweets by The Register-Guard (@registerguard)](https://twitter.com/settings/widgets)**) which can be used for all of our widget needs ([except for "search" widgets](https://github.com/registerguard/registerguard.github.com/wiki/Twitter-timeline-widget-guide#search)).
 
 To view the default widget markup, and see examples of how to modify the code, [check out the demo page](http://registerguard.github.io/bulldog/build/files/test/twitter-widgets.html).
 
