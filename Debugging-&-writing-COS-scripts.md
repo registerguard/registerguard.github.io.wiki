@@ -248,11 +248,11 @@ w link
 
 Interesting! I still get the same `%objlasterror` error!
 
-Looking at the `init()` Method in `dt.cms.support.StoryLink.cls`, I see references to `##class(dt.cms.seo.DefaultNaming).%New()`.
+In [Studio](http://docs.intersystems.com/cache20131/csp/docbook/DocBook.UI.Page.cls?KEY=GSTD), looking at the `init()` Method in `dt.cms.support.StoryLink.cls`, I see references to `##class(dt.cms.seo.DefaultNaming).%New()`.
 
-In [Studio](http://docs.intersystems.com/cache20131/csp/docbook/DocBook.UI.Page.cls?KEY=GSTD), looking at `dt.cms.seo.DefaultNaming.cls` I see a lot of talk about SEO path building and default setups.
+... looking at `dt.cms.seo.DefaultNaming.cls` I see (in the comments) a lot of talk about SEO path building and default setups.
 
-From there, I decide to use DB Visualizer to look at DefaultNaming table:
+From there, I decide to use DB Visualizer to look at the `DefaultNaming` table:
 
 ```sql
 select * from dt_cms_seo.DefaultNaming;
