@@ -60,8 +60,26 @@
 	In my case, I created a `.gitattributes`, `.gitignore` and `README.md` file.
 
 	Contents of the two dot files:
-	1. https://github.com/registerguard/gh-boiler/blob/master/.gitattributes
-	1. https://github.com/registerguard/gh-boiler/blob/master/.gitignore
+	1. <https://github.com/registerguard/gh-boiler/blob/master/.gitattributes>
+	1. <https://github.com/registerguard/gh-boiler/blob/master/.gitignore>
+	
+	--
+	
+	**Update Aug. 8, 2013:** I opted to ignore those stinkin' `_notes` folder (and their pesky children `dwsync.xml` files). To do this, you'll want to add `_notes` to your `.gitignore file. For example:
+	
+	```
+	# Project-specific: #
+	#####################
+	
+	# Ignore scattered _notes directories that Dreamweaver uses to keep track
+	# of its edits and concurrency:
+	
+	*/_notes
+	```
+	
+	**Note:** If you've already committed the `_notes` folder & `dwsync.xml` files to your repo, they you'll want to read [this](http://www.lazydada.com/2011-08-30/remove-and-ignore-dreamweaver-dwsync-xml-files-from-your-git-repo/) or [this](http://stackoverflow.com/a/3469805/922323) (don't stress if you remove the files from your local disk, as Dreamweaver will just re-create them as needed).
+	
+	--
 	
 	Put anything in the `README.md` you want, and don't forget to have fun using GitHub flavored MarkDown:
 	
