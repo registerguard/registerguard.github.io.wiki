@@ -65,7 +65,7 @@
 	
 	--
 	
-	**Update Aug. 8, 2013:** I opted to ignore those stinkin' `_notes` folder (and their pesky children `dwsync.xml` files). To do this, you'll want to add `_notes` to your `.gitignore file. For example:
+	**Update Aug. 8, 2013:** I opted to ignore those stinkin' `_notes` folder (and their pesky `dwsync.xml` children files). To do this, you'll want to add `_notes` to your `.gitignore file. For example:
 	
 	```
 	# Project-specific: #
