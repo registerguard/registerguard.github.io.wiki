@@ -306,8 +306,10 @@ if not, install it.
 Once `git` is there, on server, clone:
 
 ```bash
-$ git clone git://github.com/registerguard/bulldog.git
+$ git clone https://github.com/registerguard/bulldog.git
 ```
+
+use the `git://` version for ***both*** pushing and pulling (not read-only) [why?](https://help.github.com/articles/which-remote-url-should-i-use)
 
 ... and that's it!
 
@@ -445,4 +447,3 @@ $ git clone -b mybranch --single-branch git://sub.domain.com/repo.git
 ```
 
 [stackoverflow: Clone only one branch](http://stackoverflow.com/a/14930421/922323)
-
