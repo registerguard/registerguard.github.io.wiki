@@ -298,7 +298,7 @@ More info here:
 **A:** Log onto your server and make sure `git` is installed:
 
 ```bash
-$ git which
+$ which git
 ```
 
 if not, install it.
