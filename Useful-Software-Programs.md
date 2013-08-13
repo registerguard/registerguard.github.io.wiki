@@ -13,6 +13,7 @@
 * **GitHub GUI:** [GitHub for Windows](http://windows.github.com/) - what a clever name
 * **Markdown Editor:** [MarkdownPad](http://markdownpad.com/)
 * **Shell/Terminal:** [PowerShell](http://technet.microsoft.com/en-us/library/bb978526.aspx) &mdash; [download](http://www.microsoft.com/en-us/download/details.aspx?id=34595) *might be out of date at time of reading*
+    * Good [article](http://technet.microsoft.com/en-us/library/ee692764.aspx) on how to change the default start directory (load directly into github projects area)
 * **FTP:** [FlashFXP](http://www.flashfxp.com/) - can upload on save, unlike [FileZilla](https://filezilla-project.org/)
 
 ***
