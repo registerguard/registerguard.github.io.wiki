@@ -1,1 +1,0 @@
-<a href="#" onclick="javascript:void(str=prompt(%22Search%20docs.intersystems.com/%20for:%22,%22%22));if(str){location.href=%22http://docs.intersystems.com/cache20131/csp/docbook/DocBook.UI.SearchPageZen.cls?KeyWord=%22+str;}">2013.1</a>
