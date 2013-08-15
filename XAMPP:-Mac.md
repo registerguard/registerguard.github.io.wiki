@@ -133,7 +133,7 @@ Lastly, we need to spoof a URL. Do this by adding a few lines to your hosts file
 
 Open the above file and add:
 
-*[helpful article](http://decoding.wordpress.com/2009/04/06/how-to-edit-the-hosts-file-in-mac-os-x-leopard/) for save permission issues
+*[helpful article](http://decoding.wordpress.com/2009/04/06/how-to-edit-the-hosts-file-in-mac-os-x-leopard/) for save permission issues*
 
 ```
 127.0.0.1	git.local
