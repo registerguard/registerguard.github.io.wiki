@@ -26,6 +26,8 @@
 
 ## [[NGINX]]
 
+## [[Ruby tips]]
+
 ## [[Social sharing links]]
 
 ## [[Style Guide]]
