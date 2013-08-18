@@ -13,6 +13,7 @@
 * [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
 * [[Links & resources]]
 * [[NGINX]]
+* [[Ruby tips]]
 * [[Social sharing links]]
 * [[Style Guide]]
 * [[Sublime Text 2]]
