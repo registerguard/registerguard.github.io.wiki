@@ -15,7 +15,6 @@
 * [[NGINX]]
 * [[Ruby tips]]
 * [[Social sharing links]]
-* [[Style Guide]]
 * [[Sublime Text 2]]
 	* [[ST2: Monokai Theme]]
 * [[Twitter timeline widget guide]]
