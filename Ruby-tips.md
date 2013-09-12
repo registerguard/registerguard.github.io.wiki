@@ -1,6 +1,6 @@
 Below are notes from the perspective of a Ruby noobie; I can't guarantee anything below will work for you and/or your system.
 
-## Install RVM
+---
 
 Check ruby version:
 
