@@ -44,6 +44,15 @@ Update to latest version of Ruby:
 $ rvm install current && rvm use current
 ```
 
+... this could also work:
+
+```bash
+$ rvm upgrade 2.0.0
+# Choose 'Y' for all the questions.
+# If you wish to update your gems to the latest versions, you can do:
+$ rvm all do gem update
+```
+
 Check which version of Ruby you have installed:
 
 ```bash
