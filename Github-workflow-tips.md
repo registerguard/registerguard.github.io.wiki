@@ -80,13 +80,14 @@ It's a manual process, but GitHub's mac UI makes it rather painless.
 **A:** You'll have to do this via terminal:
 
 1. Navigate to your local repository.
-1. Add a new tag: `$ git tag -a v0.1.0 -m "v0.1.0 stable"`
-1. Push the latest tag: `$ git push --tags`
+1. List current tags: `$ git tag`.
+1. Add a new tag: `$ git tag -a v0.1.0 -m "v0.1.0 stable"`.
+1. Push the latest tag: `$ git push --tags`.
 
 **Bonus!**
 
-1. Delete the local tag: `git tag -d v0.1.0`
-1. Delete the remote tag (which removes its download link): `git push origin :v0.1.0`
+1. Delete the local tag: `git tag -d v0.1.0`.
+1. Delete the remote tag (which removes its download link): `git push origin :v0.1.0`.
 
 **Bonus!!**
 
@@ -97,7 +98,7 @@ Tag an older commit:
 ce82fdf67a8205e4ddf5ca352dea5c1c4e8a9dd9 Hello universe!
 12838cbd62e400a86e59a98323edfb4cb518496e Hello world!
 ```
-2. Next: `$ git tag -a v0.0.1 -m "v0.0.1 stable" 12838cb`
+2. Next: `$ git tag -a v0.0.1 -m "v0.0.1 stable" 12838cb`.
 3. Finally: `git push --tags`.
 
 More information on tagging here:
