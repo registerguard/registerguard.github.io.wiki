@@ -20,7 +20,9 @@
 
 --
 
-## [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
+## [[Python]]
+
+* [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
 
 ## [[Links & resources]]
 
