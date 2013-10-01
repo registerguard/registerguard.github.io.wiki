@@ -22,7 +22,7 @@
 
 ## [[Python]]
 
-* [[Get an lxml tree]]
+* [[Get an lxml tree of an xml document]]
 * [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
 
 ## [[Links & resources]]
