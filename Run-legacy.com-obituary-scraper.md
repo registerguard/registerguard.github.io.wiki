@@ -5,7 +5,7 @@ Login to `go` as `newsoper` and run the Python script from the command line.
 
 ```bash
 $ ssh newsoper@projects.registerguard.com
- [ ... buncha login homescreen stuff ... ]
+ [ ... buncha login homescreen stuff scrolls by ... ]
 $ /rgcalendar/newsoper/scripts/get_legacies_new.py
 ```
 
