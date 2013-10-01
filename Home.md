@@ -20,14 +20,14 @@
 
 --
 
+## [[Links & resources]]
+
+## [[NGINX]]
+
 ## [[Python]]
 
 * [[Get an lxml tree of an xml document]]
 * [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
-
-## [[Links & resources]]
-
-## [[NGINX]]
 
 ## [[Ruby tips]]
 
