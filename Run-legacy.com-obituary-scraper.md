@@ -1,3 +1,5 @@
+Login to `go` as `newsoper`.
+
 ```bash
 $ ssh newsoper@projects.registerguard.com
  [ ... buncha login homescreen stuff ... ]
