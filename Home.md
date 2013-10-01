@@ -20,6 +20,10 @@
 
 --
 
+## [[How Tos]]
+
+* [[Run legacy.com obituary scraper ]]
+
 ## [[Links & resources]]
 
 ## [[NGINX]]
