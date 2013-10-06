@@ -84,6 +84,7 @@ Other useful commands:
 ```bash
 $ which ruby
 $ rvm list
+$ rvm all do gem list
 ```
 
 ### Links
