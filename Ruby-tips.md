@@ -87,6 +87,19 @@ $ rvm list
 $ rvm all do gem list
 ```
 
+If you ever see an error message like:
+
+```bash
+Error fetching https://rubygems.org/:
+	SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed (https://s3.amazonaws.com/production.s3.rubygems.org/specs.4.8.gz)
+```
+
+This should help (you'll need to enter your password at prompt):
+
+```bash
+$ rvm osx-ssl-certs update all
+```
+
 ### Links
 
 * [Upgrading to Ruby 2.0 on Mountain Lion](http://architects.dzone.com/articles/upgrading-ruby-20-mountain)
