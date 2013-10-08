@@ -1,6 +1,6 @@
 ## Categories
 
-At this time (June, 2013), there's four types of [Twitter widgets](https://dev.twitter.com/docs/embedded-timelines):
+At this time (June, 2013), there're four types of [Twitter widgets](https://dev.twitter.com/docs/embedded-timelines):
 
 1. User timeline
 1. Favorites
