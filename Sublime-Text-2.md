@@ -10,6 +10,27 @@ To get to your "settings" files (and other preference files):
 
 ---
 
+### Micky's key bindings:
+
+In <kbd>Preferences > Key Bindings - User</kbd>:
+
+```json
+[
+	
+	{ "keys": ["ctrl+s"], "command": "toggle_side_bar" },
+	{ "keys": ["ctrl+shift+d"], "command": "file_diff_menu" },
+	
+	{ "keys": ["super+alt+f"], "command": "show_panel", "args": {"panel": "find"} },
+	{ "keys": ["super+f"], "command": "show_panel", "args": {"panel": "replace"} },
+	{ "keys": ["super+t"], "command": "replace_next" },
+	{ "keys": ["super+g"], "command": "find_next" },
+	{ "keys": ["super+k"], "command": "fold_tag_attributes" },
+	
+	{ "keys": ["super+m"], "command": "insert_snippet", "args": { "name": "Packages/XML/long-tag.sublime-snippet" } }
+	
+]
+```
+
 ### Micky's `Settings - User` file:
 
 ```json
