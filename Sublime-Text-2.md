@@ -16,17 +16,17 @@ To get to your "settings" files (and other preference files):
 {
 	"auto_complete_commit_on_tab": false,
 	"color_scheme": "Packages/User/Monokai Soda.tmTheme",
+	"detect_indentation": false,
 	"draw_white_space": "all",
-	"folder_exclude_patterns" : [],
-	"font_face": "Panic Sans",
-	"font_size": 15.0,
+	"font_face": "Monaco",
+	"font_size": 14.0,
 	"ignored_packages":
 	[
 		"Vintage"
 	],
 	"indent_to_bracket": true,
-	"line_padding_bottom": 2,
-	"line_padding_top": 2,
+	"line_padding_bottom": 1,
+	"line_padding_top": 1,
 	"open_files_in_new_window": false,
 	"rulers":
 	[
