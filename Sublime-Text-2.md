@@ -12,7 +12,7 @@ To get to your "settings" files (and other preference files):
 
 ### Micky's key bindings:
 
-In <kbd>Preferences > Key Bindings - User</kbd>:
+In <kbd>Preferences</kbd> `>` <kbd>Key Bindings - User</kbd>:
 
 ```json
 [
