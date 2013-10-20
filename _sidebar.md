@@ -19,6 +19,8 @@
 * [[Social sharing links]]
 * [[Sublime Text]]
 	* [[ST2: Monokai Theme]]
+	* [[ST2: Setup]]
+	* [[ST3: Setup]]
 * [[Twitter timeline widget guide]]
 * [[Unix tips & stuff]]
 * [[XAMPP]]
