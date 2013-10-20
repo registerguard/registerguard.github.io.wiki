@@ -37,8 +37,10 @@
 
 ## [[Social sharing links]]
 
-## [[Sublime Text 2]]
+## [[Sublime Text]]
 
+* [[ST2: Setup]]
+* [[ST3: Setup]]
 * [[ST2: Monokai Theme]]
 
 --
