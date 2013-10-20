@@ -17,7 +17,7 @@
 	* [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
 * [[Ruby tips]]
 * [[Social sharing links]]
-* [[Sublime Text 2]]
+* [[Sublime Text]]
 	* [[ST2: Monokai Theme]]
 * [[Twitter timeline widget guide]]
 * [[Unix tips & stuff]]
