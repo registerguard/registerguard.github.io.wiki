@@ -30,6 +30,7 @@ Copy/paste/replace the contents of your settings file with:
 
 ```json
 {
+	"always_show_minimap_viewport": true,
 	"auto_complete_commit_on_tab": false,
 	"bold_folder_labels": true,
 	"caret_style": "phase",
