@@ -1,16 +1,119 @@
-### [Official ST2 Docs](http://www.sublimetext.com/docs/2/)
+### [Official ST3 Docs](http://www.sublimetext.com/docs/3/)
 
----
 
-To get to your "settings" files (and other preference files):
+#### 1. Install!
 
-`Sublime Text 2` >> `Preferences` >> [ YOUR CHOICE GOES HERE ]
+Download [from here](http://www.sublimetext.com/3).
 
-**Note:** Changes to your setting(s) file(s) take affect immediately after save.
 
----
+#### 2. Get package control!
 
-### Micky's key bindings:
+Download instructions [found here](https://sublime.wbond.net/installation).
+
+#### 3. [Enhance](https://github.com/titoBouzout/SideBarEnhancements/tree/st3) the sidebar!
+
+1. Do: <kbd>Command</kbd> `+` <kbd>Shift</kbd> `+` <kbd>P</kbd>.
+2. Type <samp>install</samp> and select "**Package Control: Install Package**".
+3. Type <samp>sidebar</samp> and select "**SideBarEnhancements**".
+
+#### 4. Get [Soda](https://github.com/buymeasoda/soda-theme)!
+
+1. Following the same steps from above ...
+1. Install the package "**Theme - Soda**".
+1. Open your user's settings file (<kbd>Sublime Text</kbd> `>` <kbd>Preferences</kbd> `>` <kbd>Settings - User</kbd>) and add `"theme": "Soda Light 3.sublime-theme",`.
+1. Download and install Soda's [Syntax Highlighting Colour Schemes](https://github.com/buymeasoda/soda-theme#syntax-highlighting-colour-schemes).
+1. Restart ST3.
+
+#### Settings' goodness!
+
+Copy/paste/replace the contents of your settings file with:
+
+```json
+{
+	"auto_complete_commit_on_tab": false,
+	"bold_folder_labels": true,
+	"caret_style": "phase",
+	"color_scheme": "Packages/User/Monokai Soda.tmTheme",
+	"detect_indentation": false,
+	"draw_white_space": "all",
+	"font_face": "Monaco",
+	"font_size": 14.0,
+	"highlight_line": true,
+	"highlight_modified_tabs": true,
+	"ignored_packages":
+	[
+		"Vintage"
+	],
+	"indent_guide_options":
+	[
+		"draw_normal",
+		"draw_active"
+	],
+	"indent_to_bracket": true,
+	"line_padding_bottom": 1,
+	"line_padding_top": 1,
+	"open_files_in_new_window": false,
+	"rulers":
+	[
+		72,
+		76,
+		80,
+		84,
+		88,
+		92,
+		96,
+		100
+	],
+	"save_on_focus_lost": false,
+	"scroll_past_end": true,
+	"smart_indent": true,
+	"soda_folder_icons": true,
+	"theme": "Soda Dark 3.sublime-theme",
+	"trim_automatic_white_space": false,
+	"wide_caret": true,
+	"word_wrap": false
+}
+```
+
+#### 5. Modify theme!
+
+1. Do <kbd>Sublime Text</kbd> `>` <kbd>Preferences</kbd> `>` <kbd>Browse Packages...</kbd>.
+1. Open folder `User/`.
+1. Open/edit `Monokai Soda.tmTheme`.
+1. Replace the settings `<dict>` with: 
+```xml
+<key>settings</key>
+<dict>
+    <key>background</key>
+    <string>#222222</string>
+    <key>caret</key>
+    <string>#F8F8F0</string>
+    <key>foreground</key>
+    <string>#F8F8F250</string>
+    <key>gutterForeground</key>
+    <string>#F8F8F275</string>
+    <key>invisibles</key>
+    <string>#3B3A32</string>
+    <key>lineHighlight</key>
+    <string>#7FB11B15</string>
+    <key>selection</key>
+    <string>#444444</string>
+    <key>findHighlight</key>
+    <string>#FFE792</string>
+    <key>findHighlightForeground</key>
+    <string>#000000</string>
+    <key>selectionBorder</key>
+    <string>#1C1C1C</string>
+    <key>guide</key>
+    <string>#92003B</string>
+    <key>activeGuide</key>
+    <string>#7FB11B</string>
+    <key>stackGuide</key>
+    <string>#635F2D</string>
+</dict>
+```
+
+#### Key bindings!
 
 In <kbd>Preferences</kbd> `>` <kbd>Key Bindings - User</kbd>:
 
@@ -31,114 +134,6 @@ In <kbd>Preferences</kbd> `>` <kbd>Key Bindings - User</kbd>:
 ]
 ```
 
-### Micky's `Settings - User` file:
-
-```json
-{
-	"auto_complete_commit_on_tab": false,
-	"color_scheme": "Packages/User/Monokai Soda.tmTheme",
-	"detect_indentation": false,
-	"draw_white_space": "all",
-	"font_face": "Monaco",
-	"font_size": 14.0,
-	"ignored_packages":
-	[
-		"Vintage"
-	],
-	"indent_to_bracket": true,
-	"line_padding_bottom": 1,
-	"line_padding_top": 1,
-	"open_files_in_new_window": false,
-	"rulers":
-	[
-		72,
-		76,
-		80,
-		84,
-		88,
-		92,
-		96,
-		100
-	],
-	"scroll_past_end": true,
-	"smart_indent": true,
-	"theme": "Soda Dark.sublime-theme",
-	"trim_automatic_white_space": false,
-	"word_wrap": false
-}
-```
-
-**Note:** Find similar font to [Panic Sans](http://vnoel.wordpress.com/2007/04/25/coda-coding-font-panic-sans/) [here](http://www.levien.com/type/myfonts/inconsolata.html).
-
-### Patrick's `Settings - User` file:
-
-```json
-{
-	"auto_complete_commit_on_tab": false,
-	"auto_match_enabled": true,
-	"color_scheme": "Packages/User/Monokai.tmTheme",
-	"draw_white_space": "all",
-	"font_face": "Consolas",
-	"font_size": 11,
-	"ignored_packages":["Vintage"],
-	"ignored_words":["3/jquery"],
-	"indent_to_bracket": true,
-	"open_files_in_new_window": false,
-	"rulers":[72],
-	"smart_indent": true,
-	"spell_check": false,
-	"theme": "Soda Dark.sublime-theme",
-	"trim_automatic_white_space": false,
-	"word_wrap": false
-}
-```
-
-**Notes:**
-Requires: Custom Monokai Color Scheme: [[ST2:-Monokai-Theme]] and [Soda Dark theme](https://github.com/registerguard/registerguard.github.com/wiki/Sublime-Text-2#modify-app-chrome) install.
-
 ---
 
-### Modify app chrome:
-
-Check out the [Soda Theme](https://github.com/buymeasoda/soda-theme).
-
-I like Soda "dark", as it has a dark sidebar (<kbd>CTRL + S</kbd>).
-
-1. <kbd>Cmd + Shift + P</kbd> >> `Install Package` >> "Soda" theme.
-1. Add `"theme": "Soda Dark.sublime-theme"` to your user config.
-1. Restart ST2.
-
-**Note:** Themes are different from color schemes, so they just impact the sidebar and other "chrome" elements. [Another way](http://stackoverflow.com/a/13584477) to edit the sidebar color
-
-### Color scheme:
-
-I like the Soda color scheme (found as a [download on this page](https://github.com/buymeasoda/soda-theme)). Instructions:
-
-> * Download [colour-schemes.zip](http://buymeasoda.github.com/soda-theme/extras/colour-schemes.zip)
-> * Unzip and place the extracted `tmtheme` files in the Sublime Text 2 `Packages/User` folder
-> * Enable the colour scheme via `Preferences -> Color Scheme -> User`
-
-**Note:** The `Packages/User` folder is here:
-
-> `~/Library/Application\ Support/Sublime\ Text\ 2/Packages`
-
-### Change the opacity of theme rulers (aka tab stops):
-
-1. `Sublime Text 2` >> `Preferences` >> `Browse Packages...`
-1. Open folder `User`.
-1. Open/edit `Monokai Soda.tmTheme`.
-1. Modify the background setting (notice the `40`, that's the opacity value):  
-```xml
-<key>settings</key>
-    ...
-    <key>foreground</key>
-    <string>#F8F8F240</string>
-    ...
-```
-
-See:
-
-* [Sublime Text 2: How do I change the color that the row number is highlighted?](http://stackoverflow.com/a/9812619/922323)
-* [Whitespace color or transparency](http://www.sublimetext.com/forum/viewtopic.php?f=3&t=4351)
-
----
+See also: [ST2: Setup](https://github.com/registerguard/registerguard.github.com/wiki/ST2%3A-Setup)
