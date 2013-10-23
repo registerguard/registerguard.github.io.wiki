@@ -1,4 +1,6 @@
 jaq/testsrvr
+
+=== Specifications ===
 <pre>
 % /usr/apache2/bin/httpd -V
 Server version: Apache/2.0.58
@@ -15,4 +17,24 @@ httpd.conf
             |______ 1_default.conf
             |______ 2_selfserv.conf 
 </pre>
+
+=== Overview ===
 The "vhosts" on testsrvr weren't really vhosts, because only rg-tcircs.guardnet.com in 2_selfserv.conf has a ServerName directive. As a general rule, if you have 2 more vhosts than ServerNames you're likely to not have predictable results. For instance, if  only one of 2 vhosts has a servername, that url will match that vhost, and usually everything else will match (and load) the other vhost (apache2 will still give you a warning).
+
+=== apachectl, svcadm, httpd ===
+
+==== To check if a svcadm enable/disable apache2 failed: ====
+* <pre>ps -ef | grep apache</pre>
+* If you don't see anything but your search, enable failed
+* If you do see other apaches besides your search, disable failed.
+
+==== If a svcadm enable or disable fails: ====
+# <pre>/etc/apache2/bin/apachectl -t.</pre>
+# Edit httpd.conf and includes until it gives you no more than the usual not-enough-servername warning.
+# If svcadm enable still fails, keep editing httpd.conf (try taking out or taking back recent changes) until it launches. Sometimes calling apachectl from the svcadm makes it stop on lower-level errors than normal.
+# If svcadm disable keeps failing, sometimes apachectl stop will work. 
+
+svcadm invokes apachectl and puts the process-ID (pid) file here:
+ /var/run/apache2/httpd.pid
+
+in a different place than apachectl looks for it, apachectl can't stop the processes with /usr/apache2/bin/apachectl stop. If you were unable to svcadm enable apache2 then you can type /usr/apache2/bin/apachectl start and stop (as long as a bare apachectl call doesn't fail config check). 
