@@ -55,7 +55,7 @@
 
 ## [[Gateway Apache2]]
 
-* [[TestSRVR]]
+* [[TestSrvr]]
 * [[RewriteRules]]
 
 --
