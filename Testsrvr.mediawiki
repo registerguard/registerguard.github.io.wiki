@@ -1,0 +1,18 @@
+jaq/testsrvr
+<pre>
+% /usr/apache2/bin/httpd -V
+Server version: Apache/2.0.58
+Server built:   Mar 15 2007
+
+/etc/apache2/
+
+httpd.conf
+  |------- ssl.conf
+  |------- 0_csp.conf
+  |------- Redirects.conf
+  |------- vhosts
+            |______ 0_dummy.conf 
+            |______ 1_default.conf
+            |______ 2_selfserv.conf 
+</pre>
+The "vhosts" on testsrvr weren't really vhosts, because only rg-tcircs.guardnet.com in 2_selfserv.conf has a ServerName directive. As a general rule, if you have 2 more vhosts than ServerNames you're likely to not have predictable results. For instance, if  only one of 2 vhosts has a servername, that url will match that vhost, and usually everything else will match (and load) the other vhost (apache2 will still give you a warning).
