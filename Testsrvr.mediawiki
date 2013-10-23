@@ -34,7 +34,10 @@ The "vhosts" on testsrvr weren't really vhosts, because only rg-tcircs.guardnet.
 # If svcadm enable still fails, keep editing httpd.conf (try taking out or taking back recent changes) until it launches. Sometimes calling apachectl from the svcadm makes it stop on lower-level errors than normal.
 # If svcadm disable keeps failing, sometimes apachectl stop will work. 
 
+=== difference in PID files between apachectl and svcadm/apachectl ====
 svcadm invokes apachectl and puts the process-ID (pid) file here:
  /var/run/apache2/httpd.pid
+apachectl by itself puts it here:
+ /usr/local/apache2/logs/httpd.pid
 
 in a different place than apachectl looks for it, apachectl can't stop the processes with /usr/apache2/bin/apachectl stop. If you were unable to svcadm enable apache2 then you can type /usr/apache2/bin/apachectl start and stop (as long as a bare apachectl call doesn't fail config check). 
