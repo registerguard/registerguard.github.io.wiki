@@ -1,0 +1,23 @@
+rgweb-c.registerguard.com
+
+ % /usr/apache2/bin/httpd -V
+ Server version: Apache/2.0.58
+ Server built:   Mar 15 2007
+
+ /etc/apache2/
+
+ httpd.conf 
+ |----- ssl.conf
+
+rgweb-d.registerguard.com
+
+ % /usr/apache2/bin/httpd -V
+ Server version: Apache/2.0.58
+ Server built:   Mar 15 2007
+
+ /etc/apache2/
+
+ httpd.conf
+ |------ ssl.conf
+
+like huey, rgweb-c/d.registerguard.com have only the ssl.conf included. Their serverame is 127.0.0.1 (i.e, localhost)
