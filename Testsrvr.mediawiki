@@ -52,7 +52,7 @@ dependency   optional_all/error svc:/system/filesystem/autofs:default (online)
 # If svcadm enable still fails, keep editing httpd.conf (try taking out or taking back recent changes) until it launches. Sometimes calling apachectl from the svcadm makes it stop on lower-level errors than normal.
 # If svcadm disable keeps failing, sometimes apachectl stop will work. 
 
-=== Difference between httpd/apachectl and svcadm ===
+==== Difference between httpd/apachectl and svcadm ====
 
 svcadm invokes apachectl and puts the process-ID (pid) file here:
  /var/run/apache2/httpd.pid
@@ -61,7 +61,7 @@ apachectl by itself puts it here:
 so apachectl can't stop the processes with /usr/apache2/bin/apachectl stop. If you were unable to svcadm enable apache2 then you can type /usr/apache2/bin/apachectl start and stop (as long as a bare apachectl call doesn't fail config check).
 svcadm preps its apachectl call to make it more finicky on parsing, apparently. apachectl calls usually also work with /usr/apache2/bin/httpd (such as -t for a config check). However, apachectl start|restart|graceful|stop calls require the -k flag in front of them for httpd.
 
-=== Apache2 Won't Start (or Won't Stop) ===
+==== Apache2 Won't Start (or Won't Stop) ====
 * The reason is usually a bad httpd.conf (including the parsed-in includes xxx.conf).
 * svcadm fails silently
 * First, check with /usr/apache2/bin/apachectl -t until it no longer gives an error. It will often give a puzzling "NameServer *:80 has no VirtualHosts" warning, probably a bug (since, in fact, that NameServer does have VirtualHosts). Ignore THAT warning.
