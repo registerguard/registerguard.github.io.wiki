@@ -21,8 +21,25 @@ httpd.conf
 === Overview ===
 The "vhosts" on testsrvr weren't really vhosts, because only rg-tcircs.guardnet.com in 2_selfserv.conf has a ServerName directive. As a general rule, if you have 2 more vhosts than ServerNames you're likely to not have predictable results. For instance, if  only one of 2 vhosts has a servername, that url will match that vhost, and usually everything else will match (and load) the other vhost (apache2 will still give you a warning).
 
-=== apachectl, svcadm, httpd ===
+=== apachectl, svcadm, httpd, svcs ===
 
+==== To get the status of the apache2 service ====
+* <pre>svcs -l apache2</pre>
+* Sample output:
+ <pre>
+fmri         svc:/network/http:apache2
+name         Apache 2 HTTP server
+enabled      true
+state        online
+next_state   none
+state_time   Wed Oct 23 16:22:18 2013
+logfile      /var/svc/log/network-http:apache2.log
+restarter    svc:/system/svc/restarter:default
+contract_id  85549 
+dependency   require_all/error svc:/milestone/network:default (online)
+dependency   require_all/none svc:/system/filesystem/local:default (online)
+dependency   optional_all/error svc:/system/filesystem/autofs:default (online)
+ </pre>
 ==== To check if a svcadm enable/disable apache2 failed: ====
 * <pre>ps -ef | grep apache</pre>
 * If you don't see anything but your search, enable failed
