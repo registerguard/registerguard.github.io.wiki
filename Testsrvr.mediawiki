@@ -40,6 +40,7 @@ dependency   require_all/error svc:/milestone/network:default (online)
 dependency   require_all/none svc:/system/filesystem/local:default (online)
 dependency   optional_all/error svc:/system/filesystem/autofs:default (online)
 </pre>
+
 ==== To check if a svcadm enable/disable apache2 failed: ====
 * <pre>ps -ef | grep apache</pre>
 * If you don't see anything but your search, enable failed
@@ -57,4 +58,11 @@ svcadm invokes apachectl and puts the process-ID (pid) file here:
 apachectl by itself puts it here:
  /usr/local/apache2/logs/httpd.pid
 
-in a different place than apachectl looks for it, apachectl can't stop the processes with /usr/apache2/bin/apachectl stop. If you were unable to svcadm enable apache2 then you can type /usr/apache2/bin/apachectl start and stop (as long as a bare apachectl call doesn't fail config check). 
+in a different place than apachectl looks for it, apachectl can't stop the processes with /usr/apache2/bin/apachectl stop. If you were unable to svcadm enable apache2 then you can type /usr/apache2/bin/apachectl start and stop (as long as a bare apachectl call doesn't fail config check).
+
+=== Apache2 Won't Start (or Won't Stop) ===
+* The reason is usually a bad httpd.conf (including the parsed-in includes xxx.conf).
+* svcadm fails silently
+* First, check with /usr/apache2/bin/apachectl -t until it no longer gives an error. It will often give a puzzling "NameServer *:80 has no VirtualHosts" warning, probably a bug (since, in fact, that NameServer does have VirtualHosts). Ignore THAT warning.
+* One of the things that the service apparently preps apachectl with is a more finicky parser. It's possible for it still not to start or stop even if it passes apachectl -t.
+* The service puts its pid file in as an environmental variable. Sometimes it seems to flag that it should give up trying to stop or start (enable or disable). In such cases, one can follow up a svcadm enable apache2 with a very, very immediate /usr/apache2/bin/apachectl stop - which often works, since the service is telling apachectl where the http.pid file really is. Ditto for svcadm enable / apachectl start. There's probably no reason to ever stop a process if this is done correctly. Just in case it is, it's ps -ef | grep apache2, note the process id, then kill -9 or kill -kill the process id. 
