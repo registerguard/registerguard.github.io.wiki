@@ -52,7 +52,8 @@ dependency   optional_all/error svc:/system/filesystem/autofs:default (online)
 # If svcadm enable still fails, keep editing httpd.conf (try taking out or taking back recent changes) until it launches. Sometimes calling apachectl from the svcadm makes it stop on lower-level errors than normal.
 # If svcadm disable keeps failing, sometimes apachectl stop will work. 
 
-=== Difference between httpd/apachectl and svcadm ====
+=== Difference between httpd/apachectl and svcadm ===
+
 svcadm invokes apachectl and puts the process-ID (pid) file here:
  /var/run/apache2/httpd.pid
 apachectl by itself puts it here:
