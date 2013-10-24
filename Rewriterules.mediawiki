@@ -1,0 +1,10 @@
+1. If you have a RewriteCond without [_flags_] then it continues to parse the whole line until the end. For this reason, you cannot put # comments after the RewriteCond in that line, there IS no "after" in that line. Even the # sign gets parsed.
+ * For some unknown reason, the apachectl under the presets of the svcadm (which invokes apachectl) is more prone to break for this reason than simply running apachectl directly.
+1. Drop-in key/value rules like our Redirects are usually done with a RewriteMap. In our case, we'd type:
+ RewriteMap redirects text:Redirects.txt
+ RewriteRule   ^/([a-z0-9]+)$   http://${redirects:$1|/$1} [L,R]
+* If the url is http://registerguard.com/[a-z0-9]+ (e.g. abc123xyz), either go to the value for the key in Redirects.txt (i.e. http://abc123xyz might go to http://projects.registerguard.com/archive/abc123xyzspecial) or IF NO KEY IS FOUND, leave it at /abc123xyz and pass it to lightning (since the same regex finds both our sections and our vanity urls). The pipe is an "if".
+* In this case, the relevant part of Redirects.txt would be:
+... ...
+abc123xyz projects.registerguard.com/archive/abc123xyzspecial
+* Since there is no "news" in Redirects.txt, /news would stay /news

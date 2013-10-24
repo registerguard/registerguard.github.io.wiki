@@ -1,3 +1,0 @@
-1. If you have a RewriteCond without [_flags_] then it continues to parse the whole line until the end. For this reason, you cannot put # comments after the RewriteCond in that line, there IS no "after" in that line. Even the # sign gets parsed.
- * For some unknown reason, the apachectl under the presets of the svcadm (which invokes apachectl) is more prone to break for this reason than simply running apachectl directly.
-1. (TWO)
