@@ -3,7 +3,7 @@
 1. Drop-in key/value rules like our Redirects are usually done with a RewriteMap. In our case, we'd type:
  RewriteMap redirects text:Redirects.txt
  RewriteRule   ^/([a-z0-9]+)$   http://${redirects:$1|/$1} [L,R]
-* If the url is http://registerguard.com/[a-z0-9]+ (e.g. abc123xyz), either go to the value for the key in Redirects.txt (i.e. http://abc123xyz might go to http://projects.registerguard.com/archive/abc123xyzspecial) or IF NO KEY IS FOUND, leave it at /abc123xyz and pass it to lightning (since the same regex finds both our sections and our vanity urls). The pipe is an "if".
+* If the url is http://registerguard.com/[a-z0-9]+ (e.g. abc123xyz), either go to the value for the key in Redirects.txt (i.e. http://registerguard.com/abc123xyz might go to http://projects.registerguard.com/archive/abc123xyzspecial) or IF NO KEY IS FOUND, leave it at /abc123xyz and pass it to lightning (since the same regex finds both our sections and our vanity urls). The pipe is an "if".
 * In this case, the relevant part of Redirects.txt would be:
 <pre>... ...
 abc123xyz projects.registerguard.com/archive/abc123xyzspecial</pre>
