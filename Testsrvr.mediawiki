@@ -26,7 +26,7 @@ The "vhosts" on testsrvr weren't really vhosts, because only rg-tcircs.guardnet.
 ==== To get the status of the apache2 service ====
 * <pre>svcs -l apache2</pre>
 * Sample output:
- <pre>
+<pre>
 fmri         svc:/network/http:apache2
 name         Apache 2 HTTP server
 enabled      true
@@ -39,7 +39,7 @@ contract_id  85549
 dependency   require_all/error svc:/milestone/network:default (online)
 dependency   require_all/none svc:/system/filesystem/local:default (online)
 dependency   optional_all/error svc:/system/filesystem/autofs:default (online)
- </pre>
+</pre>
 ==== To check if a svcadm enable/disable apache2 failed: ====
 * <pre>ps -ef | grep apache</pre>
 * If you don't see anything but your search, enable failed
