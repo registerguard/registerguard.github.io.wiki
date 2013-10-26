@@ -6,7 +6,6 @@ _Note to ST2 users: [How can I uninstall Sublime Text 2 on Mac OS X 10.8?](http:
 
 Download [from here](http://www.sublimetext.com/3).
 
-
 #### 2. Get package control!
 
 Download instructions [found here](https://sublime.wbond.net/installation).
@@ -57,6 +56,7 @@ Copy/paste/replace the contents of your settings file with:
 	"open_files_in_new_window": false,
 	"rulers":
 	[
+		36,
 		72,
 		76,
 		80,
