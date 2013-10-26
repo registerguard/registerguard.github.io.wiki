@@ -1,5 +1,6 @@
 ### [Official ST3 Docs](http://www.sublimetext.com/docs/3/)
 
+_Note to ST2 users: [How can I uninstall Sublime Text 2 on Mac OS X 10.8?](http://www.sublimetext.com/forum/viewtopic.php?f=3&t=10390)_
 
 #### 1. Install!
 
