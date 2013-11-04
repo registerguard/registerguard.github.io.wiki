@@ -108,7 +108,7 @@ If you have a `~/.profile`, then you could add the above line to that.
 
 **2013/06/19 UPDATE:** When running `$ brew doctor`, I got this message:
 
-> Warning: /usr/local/share/python is not needed in PATH.
+> Warning: `/usr/local/share/python` is not needed in PATH.
 Formerly homebrew put Python scripts you installed via `pip` or `pip3`
 (or `easy_install`) into that directory above but now it can be removed
 from your PATH variable.
@@ -208,7 +208,7 @@ New python executable in django_1.3/bin/python
 Installing setuptools............done.
 Installing pip...............done.
 ```
-**WARNING** If you have a space in your HDD, you'll have to edit ~/.virtualenvs/django_1.3/bin/activate and put a `\` before the space in your HDD name.
+**WARNING** If you have a space in your HDD, you'll have to edit `~/.virtualenvs/django_1.3/bin/activate` and put a `\` before the space in your HDD name.
 
 You should already be in the `django_1_3` virtual environment, but here's how you navigate between envs:
 
