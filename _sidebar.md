@@ -12,6 +12,7 @@
 	* [[Example GitHub workflow and how to update Git sub modules]]
 * [[Links & resources]]
 * [[NGINX]]
+* [[OS X Terminal tweaks]]
 * [[Python]]
 	* [[Get an lxml tree]]
 	* [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
