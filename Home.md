@@ -28,6 +28,8 @@
 
 ## [[NGINX]]
 
+## [[OS X Terminal tweaks]]
+
 ## [[Python]]
 
 * [[Get an lxml tree of an xml document]]
