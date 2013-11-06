@@ -72,3 +72,11 @@ Reload using `$ source .bash_profile`.
 It also helps to turn on all "Text" options under <kbd>Preferences</kbd> `>` <kbd>Settings</kbd> `>` [Theme] `>` <kbd>Text</kbd>.
 
 Within same section, click on the <kbd>Window</kbd> button and adjust the opacity/blur of the "Background" (click on "Color & Effects").
+
+---
+
+If you're using `Terminal.app`, and tabs, and you are needing to organize tabs by name:
+
+1. Go to tab that you want to name.
+1. <kbd>Command</kbd> `+` <kbd>i</kbd>.
+1. Under the "info" section, enter desired name in the "Tab Title" field.
