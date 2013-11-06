@@ -13,3 +13,23 @@ Find keyword in file:
 ```bash
 $ grep -i error /etc/php.ini
 ```
+
+---
+
+This will print environmental variables "right now":
+
+```
+$ env
+```
+
+It shows you the useful ones, that you need need to know right now.
+
+---
+
+The ps (i.e., process status) command is used to provide information about the currently running processes, including their process identification numbers (PIDs):
+
+```
+$ ps
+```
+
+That will show you what unix shell you're using.
