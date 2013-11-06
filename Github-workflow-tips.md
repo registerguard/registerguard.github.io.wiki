@@ -357,6 +357,8 @@ Here's some quick tips:
 * To update a submodule, `cd` to the submodule directory and run `$ git pull`; if you get an error like "you aren’t on any branch" then run `$ git checkout master`.
 * Other?
 
+**Note:** You might consider using `https`, instead of `git@`, as the latter won't require authentication. Choose wisely. :)
+
 ---
 
 ##### Q: How do I setup Brew (Mac) to be the default Git command/resource?
