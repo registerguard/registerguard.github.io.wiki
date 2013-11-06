@@ -75,6 +75,8 @@ Within same section, click on the <kbd>Window</kbd> button and adjust the opacit
 
 ---
 
+### Naming tabs:
+
 If you're using `Terminal.app`, and tabs, and you are needing to organize tabs by name:
 
 1. Go to tab that you want to name.
