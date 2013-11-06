@@ -1,4 +1,4 @@
-### [`.bash_profile` vs `.bashrc`](http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html)
+### [`.bash_profile` vs `.bashrc`](http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html):
 
 > Most of the time you don't want to maintain two separate config files for login and non-login shells — when you set a `PATH`, you want it to apply to both. You can fix this by sourcing `.bashrc` from your `.bash_profile` file, then putting `PATH` and common settings in `.bashrc`.
 
@@ -13,6 +13,8 @@ fi
 > Now when you login to your machine from a console .bashrc will be called.
 
 ---
+
+### Bash history:
 
 Unfortunately, the default history length in OS X is `500` commands. That seems like a lot, but when you're running 50+ commands a day it can push older commands off the list pretty quickly. This is easily solved by setting the `HISTFILESIZE` in your `.bash_profile` file.
 
@@ -50,6 +52,8 @@ Some interesting info here:
 [Preserve bash history in multiple terminal windows](http://unix.stackexchange.com/questions/1288/preserve-bash-history-in-multiple-terminal-windows)
 
 ---
+
+### Bash colors/theme:
 
 Better color/readability, put this in your `.bash_profile`:
 
