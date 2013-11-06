@@ -28,8 +28,6 @@
 
 ## [[NGINX]]
 
-## [[OS X Terminal tweaks]]
-
 ## [[Python]]
 
 * [[Get an lxml tree of an xml document]]
@@ -49,6 +47,8 @@
 ## [[Twitter timeline widget guide]]
 
 ## [[Unix tips & stuff]]
+
+## [[Unix shell: Bash tips and tricks]]
 
 ## [[XAMPP]]
 
