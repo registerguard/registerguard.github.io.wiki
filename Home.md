@@ -46,9 +46,12 @@
 
 ## [[Twitter timeline widget guide]]
 
-## [[Unix tips & stuff]]
+## [[Unix]]
 
-## [[Unix shell: Bash tips and tricks]]
+* [[Bash shell tips and tricks]]
+* [[Tips and miscellany]]
+
+--
 
 ## [[XAMPP]]
 
