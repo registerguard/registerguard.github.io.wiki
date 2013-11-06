@@ -1,4 +1,4 @@
-###Traverse entire machine to find a filename
+Traverse entire machine to find a file name:
 
 ```bash
 $ sudo find / -name Xcode
