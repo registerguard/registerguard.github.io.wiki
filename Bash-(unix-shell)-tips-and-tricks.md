@@ -14,7 +14,7 @@ fi
 
 ---
 
-### Bash history:
+### History:
 
 Unfortunately, the default history length in OS X is `500` commands. That seems like a lot, but when you're running 50+ commands a day it can push older commands off the list pretty quickly. This is easily solved by setting the `HISTFILESIZE` in your `.bash_profile` file.
 
@@ -53,7 +53,7 @@ Some interesting info here:
 
 ---
 
-### Bash colors/theme:
+### Colors/theme:
 
 Better color/readability, put this in your `.bash_profile`:
 
