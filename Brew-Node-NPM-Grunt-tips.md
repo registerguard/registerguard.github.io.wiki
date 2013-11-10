@@ -88,6 +88,21 @@ $ npm help init
 
 … where `init` can be any one of the available commands.
 
+Checking versions of installed packages:
+
+```bash
+# For locally installed packages:
+$ npm list
+# For globally installed packages:
+$ npm list -g
+# Locally installed, without their dependencies:
+$ npm list --depth=0
+# Globally installed, without their dependencies:
+$ npm list --depth=0 -g
+# View latest latest version available on npmjs.org:
+$ npm view <package-name> version
+```
+
 ---
 
 #### Start using Grunt 4.0 now!
