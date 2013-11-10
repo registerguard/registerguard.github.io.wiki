@@ -103,6 +103,8 @@ $ npm list --depth=0 -g
 $ npm view <package-name> version
 ```
 
+* [Find the version of an installed npm package](http://stackoverflow.com/questions/10972176/find-the-version-of-an-installed-npm-package)
+
 ---
 
 #### Start using Grunt 4.0 now!
