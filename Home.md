@@ -58,12 +58,6 @@
 * [[XAMPP: Mac]]
 * [[XAMPP: Windows]]
 
-## [[Gateway Apache2]]
-
-* [[TestSrvr]]
-* [[RewriteRules]]
-* [[TestExample]]
-
 --
 
 ## [[Useful-Software-Programs]]
