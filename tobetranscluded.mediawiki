@@ -1,3 +1,5 @@
 <noinclude>This should not be included</noinclude>
 
 <includeonly>This should not show up here but only when included</includeonly>
+
+This is normal and will be in both.
