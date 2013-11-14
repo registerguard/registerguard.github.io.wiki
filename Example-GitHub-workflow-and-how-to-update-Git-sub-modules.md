@@ -20,6 +20,8 @@ Done.
 
 ##### Update Git sub-module in parent repo and push everything back up to GitHub.
 
+**Update: 11/14/2013:** [`$ git submodule update --remote`](http://stackoverflow.com/questions/8642668/how-to-make-submodule-with-detached-head-to-be-attached-to-actual-head)
+
 For related information on how to setup a sub-module, see here:
 
 [Q: I want to reference another repo from my repo ... How can I version control code inside of another repo?](https://github.com/registerguard/registerguard.github.com/wiki/Github-workflow-tips#q-i-want-to-reference-another-repo-from-my-repo--how-can-i-version-control-code-inside-of-another-repo)
