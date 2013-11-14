@@ -8,7 +8,7 @@
 	* [[Simple Git version control for a DTI Publication]]
 	* [[System Management Portal (SMP)]]
 * [[Git & GitHub]]
-	* [[Github flavored markdown chrome extension]]
+	* [[Github flavored Markdown Chrome extension]]
 	* [[Github workflow tips]]
 	* [[Example GitHub workflow and how to update Git sub modules]]
 * [[Links & resources]]
