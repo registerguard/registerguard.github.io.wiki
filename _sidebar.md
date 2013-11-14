@@ -15,6 +15,7 @@
 * [[Python]]
 	* [[Get an lxml tree]]
 	* [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
+	* [[Misculaneous python tips, tricks and commands]]
 * [[Ruby tips]]
 * [[Social sharing links]]
 * [[Sublime Text]]
