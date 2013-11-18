@@ -44,6 +44,8 @@ $ ps
 
 That will show you what unix shell you're using.
 
+---
+
 ### Permissions:
 
 Hidden files:
