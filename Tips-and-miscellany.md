@@ -60,7 +60,7 @@ Everything else:
 $ sudo chmod -R g+w *
 ```
 
-Change user/group for everything in `html/`:
+Change user/group for everything in `www/`:
 
 ```bash
 $ sudo chown -R apache:apache www/*
