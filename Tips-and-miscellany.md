@@ -33,6 +33,8 @@ the database has been created, this message will no longer appear.
 $ sudo launchctl load -w /System/Library/LaunchDaemons/com.apple.locate.plist
 ```
 
+Now, after the database has been built, you can do some fast searching of your local machine.
+
 ---
 
 ### Grep:
