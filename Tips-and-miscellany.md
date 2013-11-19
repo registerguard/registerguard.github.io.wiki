@@ -12,6 +12,29 @@ $ sudo find / -name Xcode
 
 ---
 
+### Locate:
+
+An alternative to `find` (above) is `locate`.
+
+```bash
+$ locate
+usage: locate [-0Scims] [-l limit] [-d database] pattern ...
+default database: `/var/db/locate.database' or $LOCATE_PATH
+
+$ locate websitesoff403.html
+WARNING: The locate database (/var/db/locate.database) does not exist.
+To create the database, run the following command:
+
+  sudo launchctl load -w /System/Library/LaunchDaemons/com.apple.locate.plist
+
+Please be aware that the database can take some time to generate; once
+the database has been created, this message will no longer appear.
+
+$ sudo launchctl load -w /System/Library/LaunchDaemons/com.apple.locate.plist
+```
+
+---
+
 ### Grep:
 
 Find keyword in file:
