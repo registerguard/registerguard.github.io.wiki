@@ -38,6 +38,10 @@ For related information on how to setup a sub-module, see here:
 ##### Update repo on live server (including sub-modules).
 
 * `ssh` to production/live/test server (whatever), `cd` to folder that houses your GitHub repository
+* ```bash
+$ git pull --recurse-submodules
+git submodule update --recursive
+```
 * `$ git pull --recurse-submodules && git submodule update` ([see here](http://stackoverflow.com/a/8084186/922323)).  
  > `--[no-]recurse-submodules[=yes|on-demand|no]`  
  > This option controls if new commits of all populated submodules should be fetched too (see git-config(1) and gitmodules(5)). That might be necessary to get the data needed for merging submodule commits, a feature git learned in 1.7.3. **Notice that the result of a merge will not be checked out in the submodule, "git submodule update" has to be called afterwards to bring the work tree up to date with the merge result.**
