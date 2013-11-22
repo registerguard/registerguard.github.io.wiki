@@ -37,6 +37,15 @@ For related information on how to setup a sub-module, see here:
 
 ##### Update repo on live server (including sub-modules).
 
+**Update: 11/22/2013:**
+
+[Easy way to pull latest of all submodules](http://stackoverflow.com/questions/1030169/easy-way-pull-latest-of-all-submodules#answer-8084186)
+
+```bash
+$ git pull --recurse-submodules
+git submodule update --recursive
+```
+
 * `ssh` to production/live/test server (whatever), `cd` to folder that houses your GitHub repository
 * ```bash
 $ git pull --recurse-submodules
