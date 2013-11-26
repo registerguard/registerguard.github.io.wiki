@@ -29,6 +29,8 @@
 
 ## [[NGINX]]
 
+## [[PostgreSQL tips]]
+
 ## [[Python]]
 
 * [[Get an lxml tree of an xml document]]
