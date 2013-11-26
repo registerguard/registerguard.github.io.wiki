@@ -25,7 +25,7 @@
 * [[Twitter timeline widget guide]]
 * [[Unix]]
 	* [[Bash shell tips and tricks]]
-	* [[Tips and miscellany]]
+	* [[Terminal tips and miscellany]]
 * [[XAMPP]]
 	* [[XAMPP: Mac]]
 	* [[XAMPP: Windows]]
