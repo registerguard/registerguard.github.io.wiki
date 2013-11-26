@@ -51,7 +51,7 @@
 ## [[Unix]]
 
 * [[Bash shell tips and tricks]]
-* [[Tips and miscellany]]
+* [[Terminal tips and miscellany]]
 
 --
 
