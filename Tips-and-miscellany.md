@@ -3,7 +3,7 @@
 Traverse entire machine to find a file name:
 
 ```bash
-$ sudo find / -name Xcode
+$ sudo find / -name "Xcode"
 ```
 
 `sudo` will suppress barking when trying to read directories where your ordinary login wouldn't have adequate privileges.
