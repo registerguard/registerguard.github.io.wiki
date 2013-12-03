@@ -22,6 +22,7 @@
 	- [OMG! I've commited sensitive information to my repo/wiki, how can I undo????](Github-workflow-tips#q-omg-ive-commited-sensitive-information-to-my-repowiki-how-can-i-undo)
 	- [How to clone a specific branch?](Github-workflow-tips#q-how-to-clone-a-specific-branch)
 	- [More useful commands?](Github-workflow-tips#q-more-useful-commands)
+	- [Q: How do I change a folder name in a repository that's a Git sub-module of another repository?](Github-workflow-tips#q-how-do-I-change-a-folder-name-in-a-repository-thats-a-git-sub-module-of-another-repository)
 
 ---
 
@@ -463,3 +464,19 @@ $ git log # shows what happened (like a git history) (use 'q' to quit)
 $ git status # Shows you current status of commits
 $ git diff # Shows difference between local and github repo. (use 'q' to quit)
 ```
+
+---
+
+##### Q: How do I change a folder name in a repository that's a Git sub-module of another repository?
+
+**A:**
+
+* Clone sub-module repo locally.
+	* Make sure you're working on the right branch (in this case, I want to be in `master`).
+* Make changes to folder name.
+	* If necessary, update `gh-pages` demo branch.
+* Push back to GitHub.
+
+Done.
+
+---
