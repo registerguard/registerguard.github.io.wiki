@@ -1,13 +1,15 @@
-**Goals:**
+**Note:** This document should be re-organized; as it stands currently, there's a mixture of useful and not-so-useful tips. Feel free to re-structure the information on this, and other related, pages.
+
+---
+
+## Goals
 
 1. Change folder name in a [repository](https://github.com/registerguard/benjamins) that's a Git sub-module of [another repository](https://github.com/registerguard/django-ad-manager).
 1. Update Git sub-module in parent repo and push everything back up to GitHub.
 1. Update repo on live server (including sub-modules).
-1. Because this example is a demo app, we'll need to `collect static` and clean up leftover files.
+1. Because this example is a Django app, we'll need to `collect static` and clean up leftover files.
 
----
-
-##### Change folder name in a [repository](https://github.com/registerguard/benjamins) that's a Git sub-module of [another repository](https://github.com/registerguard/django-ad-manager).
+### Change folder name in a [repository](https://github.com/registerguard/benjamins) that's a Git sub-module of [another repository](https://github.com/registerguard/django-ad-manager).
 
 * Clone sub-module repo locally.
 	* Make sure you're working on the right branch (in this case, I want to be in `master`).
@@ -18,7 +20,7 @@
 Done.
 
 
-##### Update Git sub-module in parent repo and push everything back up to GitHub.
+### Update Git sub-module in parent repo and push everything back up to GitHub.
 
 **Update: 11/14/2013:** [`$ git submodule update --remote`](http://stackoverflow.com/questions/8642668/how-to-make-submodule-with-detached-head-to-be-attached-to-actual-head)
 
@@ -30,42 +32,27 @@ For related information on how to setup a sub-module, see here:
 	* Make sure you're working on the right branch.
 * CD to the directory that contains the sub-module.
 	* For example: `$ cd ~/github/registerguard/django-ad-manager/ad_manager/static/ad_manager`.
-*  Next, run `$ git pull`; if you get an error like "you aren’t on any branch" then run `$ git checkout master`.
+* Next, run `$ git pull`; if you get an error like "you aren’t on any branch" then run `$ git checkout master`.
 	* Alternatively, you could run `$ git status` to see if you're on "a branch", then run  `$ git pull`.
 * Next, go GitHub for Mac/Windows app and you should see that there's a change to commit (the hash for the sub-module will be different and needing to be committed). Commit and sync your changes.
 	* Alternatively, if you are using the command line, `cd` to the parent repository and do `$ git commit -am 'Set sub-module version to x.x.x'`.
 
-##### Update repo on live server (including sub-modules).
+### Update repo on live server (including sub-modules).
 
----
-
-**Update: 11/22/2013:** [`Easy way to pull latest of all submodules`](http://stackoverflow.com/questions/1030169/easy-way-pull-latest-of-all-submodules#answer-8084186)
+`ssh` to production/live/test server (whatever), `cd` to folder that houses your GitHub repository.
 
 ```bash
-$ git pull --recurse-submodules
-git submodule update --recursive
+$ git pull --recurse-submodules && git submodule update
 ```
 
----
+> `--[no-]recurse-submodules[=yes|on-demand|no]`
+> This option controls if new commits of all populated submodules should be fetched too (see git-config(1) and gitmodules(5)). That might be necessary to get the data needed for merging submodule commits, a feature git learned in 1.7.3. **Notice that the result of a merge will not be checked out in the submodule, "git submodule update" has to be called afterwards to bring the work tree up to date with the merge result.**
 
-* `ssh` to production/live/test server (whatever), `cd` to folder that houses your GitHub repository
-* ```bash
-$ git pull --recurse-submodules
-git submodule update --recursive
-```
-* `$ git pull --recurse-submodules && git submodule update` ([see here](http://stackoverflow.com/a/8084186/922323)).  
- > `--[no-]recurse-submodules[=yes|on-demand|no]`  
- > This option controls if new commits of all populated submodules should be fetched too (see git-config(1) and gitmodules(5)). That might be necessary to get the data needed for merging submodule commits, a feature git learned in 1.7.3. **Notice that the result of a merge will not be checked out in the submodule, "git submodule update" has to be called afterwards to bring the work tree up to date with the merge result.**
+* [Easy way to pull latest of all submodules](http://stackoverflow.com/questions/1030169/easy-way-pull-latest-of-all-submodules#answer-8084186)
+* [Q: More useful commands?](https://github.com/registerguard/registerguard.github.com/wiki/Github-workflow-tips#q-more-useful-commands)
 
-Useful commands:
 
-```bash
-$ git log # shows what happened (like a git history) (use 'q' to quit)
-$ git status # Shows you current status of commits
-$ git diff # Shows difference between local and github repo. (use 'q' to quit)
-```
-
-##### Because this example is a demo app, we'll need to `collect static` and clean up leftover files.
+### Because this example is a Django app, we'll need to `collect static` and clean up leftover files.
 
 `cd` to your Djanog project's root and run:
 
