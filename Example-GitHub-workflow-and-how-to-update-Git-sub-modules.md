@@ -11,7 +11,7 @@ Clone parent repo locally (make sure you're working on the right branch).
 First, `cd` to the directory that contains the sub-module. For example:
 
 ```bash
-$ cd ~/github/registerguard/django-ad-manager/ad_manager/static/ad_manager`.
+$ cd ~/github/registerguard/django-ad-manager/ad_manager/static/ad_manager
 ```
 
 Next, run:
