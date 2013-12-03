@@ -21,6 +21,7 @@
 	- [How do I setup Brew (Mac) to be the default Git command/resource?](Github-workflow-tips#q-how-do-i-setup-brew-mac-to-be-the-default-git-commandresource)
 	- [OMG! I've commited sensitive information to my repo/wiki, how can I undo????](Github-workflow-tips#q-omg-ive-commited-sensitive-information-to-my-repowiki-how-can-i-undo)
 	- [How to clone a specific branch?](Github-workflow-tips#q-how-to-clone-a-specific-branch)
+	- [More useful commands?](Github-workflow-tips#q-more-useful-commands)
 
 ---
 
@@ -450,3 +451,15 @@ $ git clone -b mybranch --single-branch git://sub.domain.com/repo.git
 ```
 
 [stackoverflow: Clone only one branch](http://stackoverflow.com/a/14930421/922323)
+
+---
+
+##### Q: More useful commands?
+
+**A:** Some of these have been stated already, but these work well when used together:
+
+```bash
+$ git log # shows what happened (like a git history) (use 'q' to quit)
+$ git status # Shows you current status of commits
+$ git diff # Shows difference between local and github repo. (use 'q' to quit)
+```
