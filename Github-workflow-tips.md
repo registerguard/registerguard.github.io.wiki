@@ -22,7 +22,7 @@
 	- [OMG! I've commited sensitive information to my repo/wiki, how can I undo????](Github-workflow-tips#q-omg-ive-commited-sensitive-information-to-my-repowiki-how-can-i-undo)
 	- [How to clone a specific branch?](Github-workflow-tips#q-how-to-clone-a-specific-branch)
 	- [More useful commands?](Github-workflow-tips#q-more-useful-commands)
-	- [Q: How do I change a folder name in a repository that's a Git sub-module of another repository?](Github-workflow-tips#q-how-do-I-change-a-folder-name-in-a-repository-thats-a-git-sub-module-of-another-repository)
+	- [Q: How do I change a folder name in a repository that's a Git sub-module of another repository?](Github-workflow-tips#q-how-do-i-change-a-folder-name-in-a-repository-thats-a-git-sub-module-of-another-repository)
 
 ---
 
