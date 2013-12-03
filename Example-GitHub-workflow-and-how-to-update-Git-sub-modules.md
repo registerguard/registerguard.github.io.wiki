@@ -1,6 +1,18 @@
+### Clone repo locally ...
+
+... and recurse submodules:
+
+ ```bash
+ # A development location on your local drive:
+ $ git clone --recursive git://github.com/registerguard/marketplace.git
+ $ cd marketplace
+ ```
+
+* [How to `git clone` including submodules?](http://stackoverflow.com/a/4438292/922323)
+
 ### Update Git sub-module in parent repo and push everything back up to GitHub.
 
-Clone parent repo locally (make sure you're working on the right branch).
+Make sure you're working on the right branch.
 
 **Technique #1:**
 
