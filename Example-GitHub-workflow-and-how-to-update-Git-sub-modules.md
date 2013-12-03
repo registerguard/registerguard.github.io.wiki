@@ -1,30 +1,52 @@
-### Change folder name in a [repository](https://github.com/registerguard/benjamins) that's a Git sub-module of [another repository](https://github.com/registerguard/django-ad-manager).
-
-* Clone sub-module repo locally.
-	* Make sure you're working on the right branch (in this case, I want to be in `master`).
-* Make changes to folder name.
-	* If necessary, update `gh-pages` demo branch.
-* Push back to GitHub.
-
-Done.
-
-
 ### Update Git sub-module in parent repo and push everything back up to GitHub.
 
-**Update: 11/14/2013:** [`$ git submodule update --remote`](http://stackoverflow.com/questions/8642668/how-to-make-submodule-with-detached-head-to-be-attached-to-actual-head)
+Clone parent repo locally (make sure you're working on the right branch).
+
+**Technique #1:**
+
+[`$ git submodule update --remote`](http://stackoverflow.com/questions/8642668/how-to-make-submodule-with-detached-head-to-be-attached-to-actual-head)
+
+**Technique #2:**
+
+First, `cd` to the directory that contains the sub-module. For example:
+
+```bash
+$ cd ~/github/registerguard/django-ad-manager/ad_manager/static/ad_manager`.
+```
+
+Next, run:
+
+```bash
+$ git pull
+```
+
+If you get an error like:
+
+> Not currently on any branch.
+
+... then run:
+
+```bash
+$ git checkout master
+```
+
+Alternatively, you could run:
+
+```bash
+$ git status
+```
+
+... to see if you're on "a branch", then run:
+
+```bash
+$ git pull
+```
+
+Finally, open GitHub for Mac/Windows app and you should see that there's a change to commit (the hash for the sub-module will be different and needing to be committed). Commit and sync your changes. Alternatively, if you prefer command line, `cd` to the parent repository and do `$ git commit -am 'Set sub-module version to x.x.x'`.
 
 For related information on how to setup a sub-module, see here:
 
-[Q: I want to reference another repo from my repo ... How can I version control code inside of another repo?](https://github.com/registerguard/registerguard.github.com/wiki/Github-workflow-tips#q-i-want-to-reference-another-repo-from-my-repo--how-can-i-version-control-code-inside-of-another-repo)
-
-* Clone parent repo locally.
-	* Make sure you're working on the right branch.
-* CD to the directory that contains the sub-module.
-	* For example: `$ cd ~/github/registerguard/django-ad-manager/ad_manager/static/ad_manager`.
-* Next, run `$ git pull`; if you get an error like "you aren’t on any branch" then run `$ git checkout master`.
-	* Alternatively, you could run `$ git status` to see if you're on "a branch", then run  `$ git pull`.
-* Next, go GitHub for Mac/Windows app and you should see that there's a change to commit (the hash for the sub-module will be different and needing to be committed). Commit and sync your changes.
-	* Alternatively, if you are using the command line, `cd` to the parent repository and do `$ git commit -am 'Set sub-module version to x.x.x'`.
+* [Q: I want to reference another repo from my repo ... How can I version control code inside of another repo?](https://github.com/registerguard/registerguard.github.com/wiki/Github-workflow-tips#q-i-want-to-reference-another-repo-from-my-repo--how-can-i-version-control-code-inside-of-another-repo)
 
 ### Update repo on live server (including sub-modules).
 
