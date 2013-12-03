@@ -1,14 +1,3 @@
-**Note:** This document should be re-organized; as it stands currently, there's a mixture of useful and not-so-useful tips. Feel free to re-structure the information on this, and other related, pages.
-
----
-
-## Goals
-
-1. Change folder name in a [repository](https://github.com/registerguard/benjamins) that's a Git sub-module of [another repository](https://github.com/registerguard/django-ad-manager).
-1. Update Git sub-module in parent repo and push everything back up to GitHub.
-1. Update repo on live server (including sub-modules).
-1. Because this example is a Django app, we'll need to `collect static` and clean up leftover files.
-
 ### Change folder name in a [repository](https://github.com/registerguard/benjamins) that's a Git sub-module of [another repository](https://github.com/registerguard/django-ad-manager).
 
 * Clone sub-module repo locally.
