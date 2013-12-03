@@ -42,7 +42,11 @@ $ git status
 $ git pull
 ```
 
-Finally, open GitHub for Mac/Windows app and you should see that there's a change to commit (the hash for the sub-module will be different and needing to be committed). Commit and sync your changes. Alternatively, if you prefer command line, `cd` to the parent repository and do `$ git commit -am 'Set sub-module version to x.x.x'`.
+Finally, open GitHub for Mac/Windows app and you should see that there's a change to commit (the hash for the sub-module will be different and needing to be committed). Commit and sync your changes. Alternatively, if you prefer command line, `cd` to the parent repository and run:
+
+```bash
+$ git commit -am 'Set sub-module version to x.x.x'
+```
 
 For related information on how to setup a sub-module, see here:
 
