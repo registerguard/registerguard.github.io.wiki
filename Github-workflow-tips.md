@@ -21,7 +21,7 @@
 	- [How do I setup Brew (Mac) to be the default Git command/resource?](Github-workflow-tips#q-how-do-i-setup-brew-mac-to-be-the-default-git-commandresource)
 	- [OMG! I've commited sensitive information to my repo/wiki, how can I undo????](Github-workflow-tips#q-omg-ive-commited-sensitive-information-to-my-repowiki-how-can-i-undo)
 	- [How to clone a specific branch?](Github-workflow-tips#q-how-to-clone-a-specific-branch)
-	- [More useful commands?](Github-workflow-tips#q-more-useful-commands)
+	- [How to check for changes on remote (origin) git repository?](Github-workflow-tips#q-how-to-check-for-changes-on-remote-origin-git-repository)
 	- [Q: How do I change a folder name in a repository that's a Git sub-module of another repository?](Github-workflow-tips#q-how-do-i-change-a-folder-name-in-a-repository-thats-a-git-sub-module-of-another-repository)
 
 ---
@@ -455,7 +455,7 @@ $ git clone -b mybranch --single-branch git://sub.domain.com/repo.git
 
 ---
 
-##### Q: More useful commands?
+##### Q: How to check for changes on remote (origin) git repository?
 
 **A:** Some of these have been stated already, but these work well when used together:
 
@@ -464,6 +464,21 @@ $ git log # shows what happened (like a git history) (use 'q' to quit)
 $ git status # Shows you current status of commits
 $ git diff # Shows difference between local and github repo. (use 'q' to quit)
 ```
+
+Other options:
+
+```bash
+# Bring your remote refs up to date:
+$ git remote update
+# Test whether the branch you are tracking is ahead, behind or has diverged;
+# If it says nothing, the local and remote are the same:
+$ git status -uno
+# This command will show you the commits in all of the branches
+# whose names end in master (eg master and origin/master):
+$ git show-branch *master
+```
+
+* [git: check if pull needed](http://stackoverflow.com/questions/3258243/git-check-if-pull-needed/3278427#3278427)
 
 ---
 
