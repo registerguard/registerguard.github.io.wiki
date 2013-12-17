@@ -470,12 +470,20 @@ Other options:
 ```bash
 # Bring your remote refs up to date:
 $ git remote update
+
 # Test whether the branch you are tracking is ahead, behind or has diverged;
 # If it says nothing, the local and remote are the same:
 $ git status -uno
+
 # This command will show you the commits in all of the branches
 # whose names end in master (eg master and origin/master):
 $ git show-branch *master
+```
+
+Short version to see if you're ahead or behind:
+
+```
+$ git remote update && git status
 ```
 
 * [git: check if pull needed](http://stackoverflow.com/questions/3258243/git-check-if-pull-needed/3278427#3278427)
