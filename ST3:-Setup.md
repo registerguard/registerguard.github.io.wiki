@@ -37,7 +37,6 @@ Copy/paste/replace the contents of your settings file with:
 	"color_scheme": "Packages/User/Monokai Soda.tmTheme",
 	"detect_indentation": false,
 	"draw_white_space": "all",
-	"folder_exclude_patterns" : [],
 	"font_face": "Monaco",
 	"font_size": 14.0,
 	"highlight_line": true,
@@ -55,6 +54,7 @@ Copy/paste/replace the contents of your settings file with:
 	"line_padding_bottom": 1,
 	"line_padding_top": 1,
 	"open_files_in_new_window": false,
+	"preview_on_click": true,
 	"rulers":
 	[
 		36,
@@ -69,6 +69,8 @@ Copy/paste/replace the contents of your settings file with:
 	],
 	"save_on_focus_lost": false,
 	"scroll_past_end": true,
+	"show_encoding": true,
+	"show_line_endings": true,
 	"smart_indent": true,
 	"soda_folder_icons": true,
 	"theme": "Soda Dark 3.sublime-theme",
