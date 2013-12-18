@@ -37,6 +37,7 @@ Copy/paste/replace the contents of your settings file with:
 	"color_scheme": "Packages/User/Monokai Soda.tmTheme",
 	"detect_indentation": false,
 	"draw_white_space": "all",
+	"folder_exclude_patterns" : [],
 	"font_face": "Monaco",
 	"font_size": 14.0,
 	"highlight_line": true,
