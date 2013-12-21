@@ -106,7 +106,7 @@ Now that `rvm` has been installed, you can [install `gem`s like normal](http://s
 $ gem install rails #, etc ...
 ```
 
-Don't forget to source your `.bashrc` or restart terminal after upgrading.
+**Note:** Don't forget to source your `.bashrc` or restart terminal after upgrading.
 
 ### Links
 
