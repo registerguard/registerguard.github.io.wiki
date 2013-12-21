@@ -100,8 +100,15 @@ This should help (you'll need to enter your password at prompt):
 $ rvm osx-ssl-certs update all
 ```
 
+Now that `rvm` has been installed, you can [install `gem`s like normal](http://stackoverflow.com/a/5758519/922323):
+
+```bash
+$ gem install rails #, etc ...
+```
+
 ### Links
 
+* [How do I install Ruby gems when using RVM?](http://stackoverflow.com/questions/5758276/how-do-i-install-ruby-gems-when-using-rvm)
 * [Upgrading to Ruby 2.0 on Mountain Lion](http://architects.dzone.com/articles/upgrading-ruby-20-mountain)
 * [How to update Ruby to 1.9.x on Mac?](http://stackoverflow.com/a/14182172/922323)
 * [Installing Ruby 2.0.0 with RVM and Homebrew on Mac OS X 10.8 Mountain Lion](http://www.interworks.com/blogs/ckaukis/2013/03/05/installing-ruby-200-rvm-and-homebrew-mac-os-x-108-mountain-lion)
