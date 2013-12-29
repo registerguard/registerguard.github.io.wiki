@@ -1,3 +1,7 @@
+**See also:** [RG virtual env setup guide](https://github.com/registerguard/tracker/wiki/RG-virtual-env-setup-guide)
+
+---
+
 What we did to get a clean install of python, virtualenv and virtualenvwrapper (somehow, we both ended up with multiple Pythons installed — and I had multiple virtualenvs!):
 
 ```bash
