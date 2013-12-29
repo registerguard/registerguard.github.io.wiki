@@ -188,7 +188,7 @@ Now let's create our virtual environment!
 I decided to call mine `django_1_3`, so I can run multiple versions of Django and keep them organized by name.
 
 ```bash
-$ mkvirtualenv django_1.3
+$ mkvirtualenv --no-site-packages django_1.3
 New python executable in django_1.3/bin/python
 Installing setuptools............done.
 Installing pip...............done.
