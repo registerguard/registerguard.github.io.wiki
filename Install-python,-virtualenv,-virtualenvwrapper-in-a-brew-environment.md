@@ -159,9 +159,17 @@ mkdir .virtualenvs
 Add these lines to your `.bash_profile`:
 
 ```bash
-# Virtualenv & virtualenvwrapper:
+# Python virtual environments:
 export WORKON_HOME=$HOME/.virtualenvs
-source /usr/local/share/python/virtualenvwrapper.sh
+#export WORKON_HOME=/tmp/foo/.virtualenvs
+export VIRTUALENVWRAPPER_VIRTUALENV_ARGS='--no-site-packages'
+export PIP_VIRTUALENV_BASE=$WORKON_HOME
+export PIP_RESPECT_VIRTUALENV=true
+if -r /usr/local/bin/virtualenvwrapper.sh; then
+    source /usr/local/bin/virtualenvwrapper.sh
+else
+    echo "WARNING: Can't find virtualenvwrapper.sh"
+fi
 ```
 
 Open a new terminal window and type:
