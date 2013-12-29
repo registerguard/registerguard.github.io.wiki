@@ -95,23 +95,6 @@ $ brew info python
 
 ... will give you lots of details as well.
 
---
-
-**2013/06/19 UPDATE:** When running `$ brew doctor`, I got this message:
-
-> Warning: `/usr/local/share/python` is not needed in PATH.
-Formerly homebrew put Python scripts you installed via `pip` or `pip3`
-(or `easy_install`) into that directory above but now it can be removed
-from your PATH variable.
-Python scripts will now install into /usr/local/bin.
-You can delete anything, except 'Extras', from the /usr/local/share/python
-(and /usr/local/share/python3) dir and install affected Python packages
-anew with `pip install --upgrade`.
-
-... Which means that adding `/usr/local/share/python` to your path is no longer needed.
-
---
-
 It's also good to know that the order of profile-related files loads in this order:
 
 ```
@@ -121,6 +104,8 @@ It's also good to know that the order of profile-related files loads in this ord
 ```
 
 ... whichever one is found first will be used by the shell.
+
+Check out [Bashstrap](https://github.com/barryclark/bashstrap) for some good tips on how to setup your dot `bash` files.
 
 2.
 
