@@ -129,7 +129,7 @@ You can also type:
 
 ```bash
 $ which virtualenv
-/usr/local/share/python/virtualenv
+/usr/local/bin/virtualenv
 ```
 
 ... or:
