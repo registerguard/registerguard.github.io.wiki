@@ -53,7 +53,11 @@ $ mkvirtualenv foo
 
 1.
 
-Install Python `2.x` using brew.
+Install Python `2.x` using brew (see John's version above as well):
+
+```bash
+$ brew install python
+```
 
 Before installation, check your python version and path for comparison's sake.
 
