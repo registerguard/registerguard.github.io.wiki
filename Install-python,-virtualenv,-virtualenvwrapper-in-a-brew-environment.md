@@ -93,20 +93,7 @@ Also, this:
 $ brew info python
 ```
 
-... will give you some good info, like:
-
-> Executable python scripts will be put in:
->   /usr/local/share/python  
-> so you may want to put "/usr/local/share/python" in your PATH, too.
-
-Which means you should open/create a `~/.bash_profile` and add this:
-
-```bash
-# Python:
-export PATH=/usr/local/share/python:$PATH
-```
-
-If you have a `~/.profile`, then you could add the above line to that.
+... will give you lots of details as well.
 
 --
 
