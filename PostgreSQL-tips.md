@@ -27,3 +27,13 @@ ALTER TABLE turin_image
     ADD "fileheader_id" int;
 COMMIT;
 ```
+
+The above creates what adding
+
+```python
+    cms_picture_id = models.IntegerField(null=True, blank=True)
+    priority_id = models.IntegerField(null=True, blank=True)
+    fileheader_id = models.IntegerField(null=True, blank=True)
+```
+
+to the `model.py` would do (and you have to add the above to the `model.py` to keep the ORM happy).
