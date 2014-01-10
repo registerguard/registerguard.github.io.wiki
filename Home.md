@@ -29,7 +29,7 @@
 
 ## [[NGINX]]
 
-## [[PostgreSQL tips (ALTERing an existing database)]]
+## [[PostgreSQL tips (ALTERing existing table)]]
 
 ## [[Python]]
 
