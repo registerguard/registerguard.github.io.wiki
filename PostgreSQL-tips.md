@@ -17,7 +17,7 @@ Also:
 ALTER TABLE epd_incident ALTER COLUMN pd_id TYPE bigint;
 ```
 
-To add columns to an existing table (avoiding `dumpdata` make change `loaddata`):
+To add columns to an existing table (avoiding `dumpdata`, make change, `loaddata`):
 
 ```sql
 BEGIN;
