@@ -1,4 +1,4 @@
-To enlarge an existing column:
+To **enlarge an existing column**:
 
 ```sql
 ALTER TABLE epd_incident ALTER COLUMN ofc TYPE varchar(200);
@@ -17,7 +17,7 @@ Also:
 ALTER TABLE epd_incident ALTER COLUMN pd_id TYPE bigint;
 ```
 
-To add columns to an existing table (avoiding `dumpdata`, make change(s), `loaddata`):
+To **add columns to an existing table** (avoiding `dumpdata`, make change(s), `loaddata`):
 
 ```sql
 BEGIN;
