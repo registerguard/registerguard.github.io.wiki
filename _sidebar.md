@@ -13,7 +13,7 @@
 	* [[Example GitHub workflow and how to update Git sub modules]]
 * [[Links & resources]]
 * [[NGINX]]
-* [[PostgreSQL tips (ALTERing an existing database)]]
+* [[PostgreSQL tips (ALTERing existing table))]]
 * [[Python]]
 	* [[Get an lxml tree]]
 	* [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
