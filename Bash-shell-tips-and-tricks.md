@@ -82,3 +82,10 @@ If you're using `Terminal.app`, and tabs, and you are needing to organize tabs b
 1. Go to tab that you want to name.
 1. <kbd>Command</kbd> `+` <kbd>i</kbd>.
 1. Under the "info" section, enter desired name in the "Tab Title" field.
+
+---
+
+### Linkages:
+
+* [Quick tip for developers who use OS X](https://news.ycombinator.com/item?id=7051091)
+* [barryclark / bashstrap](https://github.com/barryclark/bashstrap)
