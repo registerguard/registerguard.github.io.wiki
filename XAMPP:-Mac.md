@@ -125,6 +125,8 @@ NameVirtualHost *:80
 </VirtualHost>
 ```
 
+### Spoof:
+
 Lastly, we need to spoof a URL. Do this by adding a few lines to your hosts file:
 
 ```
