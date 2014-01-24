@@ -7,7 +7,7 @@ Remove:
 * `~/Library/Preferences/com.apple.serverd.plist`
 * `/Library/Preferences/com.apple.servermgrd.plist`
 * `~/Library/Preferences/com.apple.servermgrd.plist`
-*  ... and basically anything else `com.apple.serve*.plist` in yours and System `/Library/Preferences`
+*  ... and basically anything else `com.apple.serve*.plist` in yours and the System's `/Library/Preferences`
 * The folder `/Library/Server`
 * Check for `~/Library/Server`; don't think there was one, but just to be sure ... 
 
