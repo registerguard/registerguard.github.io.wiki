@@ -17,6 +17,7 @@
 * [[Links & resources]]
 * [[NGINX]]
 * [[PostgreSQL tips (ALTERing existing table)]]
+        * [[PostgreSQL Django cheat sheet]]
 * [[Python]]
 	* [[Get an lxml tree]]
 	* [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
