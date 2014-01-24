@@ -5,7 +5,6 @@ Remove:
 * The `Server app`.
 * `/Library/Preferences/com.apple.serverd.plist`
 * `~/Library/Preferences/com.apple.serverd.plist`
-* `~/Library/Preferences/com.apple.serverd.plist`
 * `/Library/Preferences/com.apple.servermgrd.plist`
 * `~/Library/Preferences/com.apple.servermgrd.plist`
 *  ... basically anything `com.apple.serve*.plist` in yours and System `/Library/Preferences`
