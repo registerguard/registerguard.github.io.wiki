@@ -23,7 +23,8 @@
 
 ## [[How Tos]]
 
-* [[Run legacy.com obituary scraper ]]
+* [[Remove OS X Server.app]]
+* [[Run legacy.com obituary scraper]]
 
 ## [[Links & resources]]
 
