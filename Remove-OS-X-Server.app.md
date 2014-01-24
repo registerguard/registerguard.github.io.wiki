@@ -2,7 +2,7 @@ This came from http://support.apple.com/kb/TS5237, which, technically, is tellin
 
 Remove:
 
-* The pre-release version of `Server app`.
+* The `Server app`.
 * `/Library/Preferences/com.apple.serverd.plist`
 * `~/Library/Preferences/com.apple.serverd.plist`
 * `~/Library/Preferences/com.apple.serverd.plist`
