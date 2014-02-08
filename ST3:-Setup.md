@@ -132,7 +132,8 @@ In <kbd>Preferences</kbd> `>` <kbd>Key Bindings - User</kbd>:
 	{ "keys": ["super+f"], "command": "show_panel", "args": {"panel": "replace"} },
 	{ "keys": ["super+t"], "command": "replace_next" },
 	{ "keys": ["super+g"], "command": "find_next" },
-	{ "keys": ["super+k"], "command": "fold_tag_attributes" }
+	{ "keys": ["super+k"], "command": "fold_tag_attributes" },
+	{ "keys": ["super+m"], "command": "insert_snippet", "args": { "name": "Packages/XML/long-tag.sublime-snippet" } }
 	
 ]
 ```
