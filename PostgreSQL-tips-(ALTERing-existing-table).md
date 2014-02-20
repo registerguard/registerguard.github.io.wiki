@@ -38,7 +38,7 @@ The above creates what adding
 
 to the `model.py` would do (and you have to add the above to the `model.py` to keep the ORM happy).
 
-Also, to add a column and make it NOT NULL, you have to do it in two steps; add the column, then modify it:
+Also, to add a column and make it `NOT NULL`, you have to do it in two steps; add the column, then modify it:
 
 ```sql
 projects=> BEGIN;
