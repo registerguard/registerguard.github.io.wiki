@@ -37,3 +37,17 @@ The above creates what adding
 ```
 
 to the `model.py` would do (and you have to add the above to the `model.py` to keep the ORM happy).
+
+Also,  
+
+```sql
+projects=> BEGIN;
+BEGIN
+projects=> ALTER TABLE django_obit_desk2_obituary ADD "print_date_format" boolean;
+ALTER TABLE
+projects=> ALTER TABLE django_obit_desk2_obituary ALTER COLUMN obituary_in_system SET NOT NULL;
+ALTER TABLE
+projects=> COMMIT;
+COMMIT
+projects=> 
+```
