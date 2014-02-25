@@ -103,6 +103,15 @@ $ npm list --depth=0 -g
 $ npm view <package-name> version
 ```
 
+Upgrade an `npm` package:
+
+```bash
+npm update # Updates all local packages.
+npm update item # Where "item" is a package name.
+npm update -g # Updates all "global" npm packages.
+npm update item -g # Where "item" is a "global" package name.
+```
+
 * [Find the version of an installed npm package](http://stackoverflow.com/questions/10972176/find-the-version-of-an-installed-npm-package)
 
 ---
