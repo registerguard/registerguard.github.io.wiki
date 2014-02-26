@@ -11,3 +11,6 @@ Remove:
 * The folder `/Library/Server`
 * Check for `~/Library/Server`; don't think there was one, but just to be sure ... 
 
+====
+
+Instead of going through the above, consider [vagrant](http://www.vagrantup.com/)
