@@ -13,4 +13,4 @@ Remove:
 
 ====
 
-Instead of going through the above, consider [vagrant](http://www.vagrantup.com/)
+Instead of going through the above, consider [vagrant](http://www.vagrantup.com/), "Create and configure lightweight, reproducible, and portable development environments."
