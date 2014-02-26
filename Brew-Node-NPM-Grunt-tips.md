@@ -24,6 +24,10 @@ Regularly run:
 
 ```bash
 $ brew update
+# ... or:
+$ brew update && brew cleanup
+# You can run this less often:
+$ brew upgrade
 ```
 
 > Fetch the newest version of Homebrew from GitHub using git.
