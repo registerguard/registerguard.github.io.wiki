@@ -141,3 +141,9 @@ In <kbd>Preferences</kbd> `>` <kbd>Key Bindings - User</kbd>:
 ---
 
 See also: [ST2: Setup](https://github.com/registerguard/registerguard.github.com/wiki/ST2%3A-Setup)
+
+---
+
+### Links:
+
+* [Sublime Text Config: The best way to configure sublime text.](http://eduardolopes.github.io/sublime-config/)
