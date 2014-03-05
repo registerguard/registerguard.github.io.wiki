@@ -32,14 +32,26 @@ Copy/paste/replace the contents of your settings file with:
 {
 	"always_show_minimap_viewport": true,
 	"auto_complete_commit_on_tab": false,
+	"auto_match_enabled": true,
 	"bold_folder_labels": true,
 	"caret_style": "phase",
+	"close_windows_when_empty": false,
 	"color_scheme": "Packages/User/Monokai Soda.tmTheme",
 	"detect_indentation": false,
+	"drag_text": true,
 	"draw_white_space": "all",
-	"folder_exclude_patterns": [],
+	"fade_fold_buttons": true,
+	"folder_exclude_patterns":
+	[
+	],
 	"font_face": "Monaco",
-	"font_size": 14.0,
+	"font_options":
+	[
+		"subpixel_antialias",
+		"no_round",
+		"no_italic"
+	],
+	"font_size": 14,
 	"highlight_line": true,
 	"highlight_modified_tabs": true,
 	"ignored_packages":
@@ -75,6 +87,7 @@ Copy/paste/replace the contents of your settings file with:
 	"smart_indent": true,
 	"soda_folder_icons": true,
 	"theme": "Soda Dark 3.sublime-theme",
+	"tree_animation_enabled": true,
 	"trim_automatic_white_space": false,
 	"wide_caret": true,
 	"word_wrap": false
@@ -127,13 +140,12 @@ In <kbd>Preferences</kbd> `>` <kbd>Key Bindings - User</kbd>:
 [
 	
 	{ "keys": ["ctrl+s"], "command": "toggle_side_bar" },
-	
 	{ "keys": ["super+alt+f"], "command": "show_panel", "args": {"panel": "find"} },
 	{ "keys": ["super+f"], "command": "show_panel", "args": {"panel": "replace"} },
-	{ "keys": ["super+t"], "command": "replace_next" },
 	{ "keys": ["super+g"], "command": "find_next" },
 	{ "keys": ["super+k"], "command": "fold_tag_attributes" },
-	{ "keys": ["super+m"], "command": "insert_snippet", "args": { "name": "Packages/XML/long-tag.sublime-snippet" } }
+	{ "keys": ["super+m"], "command": "insert_snippet", "args": { "name": "Packages/XML/long-tag.sublime-snippet" } },
+	{ "keys": ["super+t"], "command": "replace_next" }
 	
 ]
 ```
