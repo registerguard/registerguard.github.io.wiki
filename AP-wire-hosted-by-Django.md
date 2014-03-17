@@ -2,8 +2,8 @@
 ## Indices!  
 **Note:** The integer at the end of the URL determines how many entries are returned.  
 
-**Arts**: http://projects.registerguard.com/arts/top/index/25/  
-**Business**: http://projects.registerguard.com/biz/top/index/25/  
+**Arts**: http://projects.registerguard.com/apf/arts/index/25/  
+**Business**: http://projects.registerguard.com/apf/biz/index/25/  
 **Entertainment**: http://projects.registerguard.com/apf/enter/index/25/  
 **Health**: http://projects.registerguard.com/apf/health/index/25/  
 **International**: http://projects.registerguard.com/apf/intl/index/25/  
