@@ -52,6 +52,8 @@ $ rvm upgrade 2 # Gets latest v2.
 # Choose 'Y' for all the questions.
 # If you wish to update your gems to the latest versions, you can do:
 $ rvm all do gem update
+# At some point after upgrading, you might need to do:
+$ rvm alias create default ruby-2.1.1
 ```
 
 Check which version of Ruby you have installed:
@@ -59,6 +61,8 @@ Check which version of Ruby you have installed:
 ```bash
 $ ruby -v
 ruby 1.9.3p194 (2012-04-20 revision 35410) [x86_64-darwin12.1.0]
+$ rvm all do ruby -v
+ruby 2.1.1p76 (2014-02-24 revision 45161) [x86_64-darwin13.0]
 ```
 
 Upgrade RubyGems:
