@@ -47,7 +47,8 @@ $ rvm install current && rvm use current
 ... this could also work:
 
 ```bash
-$ rvm upgrade 2.0.0
+$ # rvm upgrade 2.0.0
+$ rvm upgrade 2 # Gets latest v2.
 # Choose 'Y' for all the questions.
 # If you wish to update your gems to the latest versions, you can do:
 $ rvm all do gem update
