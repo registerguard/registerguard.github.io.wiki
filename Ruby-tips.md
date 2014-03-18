@@ -56,7 +56,7 @@ $ rvm all do gem update
 $ rvm alias create default ruby-2.1.1
 ```
 
-Docs: [Setting the default Ruby ](https://rvm.io/rubies/default)
+* Docs: [Setting the default Ruby ](https://rvm.io/rubies/default)
 
 Check which version of Ruby you have installed:
 
