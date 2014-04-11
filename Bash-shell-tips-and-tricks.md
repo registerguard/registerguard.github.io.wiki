@@ -76,11 +76,17 @@ export LSCOLORS=ExFxBxDxCxegedabagacad
 alias ls='ls -GFh'
 ```
 
+… Or, use the color theme from: [Bashstrap](https://github.com/barryclark/bashstrap).
+
 Reload using `$ source .bash_profile`.
 
 It also helps to turn on all "Text" options under <kbd>Preferences</kbd> `>` <kbd>Settings</kbd> `>` [Theme] `>` <kbd>Text</kbd>.
 
 Within same section, click on the <kbd>Window</kbd> button and adjust the opacity/blur of the "Background" (click on "Color & Effects").
+
+Here's a theme I like:
+
+* [Mac OS X Lion Terminal Theme: Peppermint](http://noahfrederick.com/blog/2011/lion-terminal-theme-peppermint/)
 
 ---
 
