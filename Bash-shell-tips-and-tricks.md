@@ -12,6 +12,15 @@ fi
 
 > Now when you login to your machine from a console .bashrc will be called.
 
+Alternatively, you could make `.bash_profile` your main config file by adding this:
+
+```bash
+# Nothing to see here — Everything's in .bash_profile:
+[ -n "$PS1" ] && source ~/.bash_profile
+```
+
+… to your `.bashrc` file (thank you [Bashstrap](https://github.com/barryclark/bashstrap)!)
+
 ---
 
 ### History:
