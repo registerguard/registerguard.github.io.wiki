@@ -1,5 +1,3 @@
-## [[AP wire hosted by Django (ap_wfm app)]]
-
 ## [[Brew Node NPM Grunt tips]]
 
 ## [[Caché & Lightning]]
