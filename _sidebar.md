@@ -1,4 +1,3 @@
-* [[AP wire hosted by Django]]
 * [[Brew Node NPM Grunt tips]]
 * [[Caché & Lightning]]
 	* [[CSP RULEs]]
