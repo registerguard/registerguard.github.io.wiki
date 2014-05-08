@@ -1,5 +1,7 @@
 **Note to RG staff:** There's also some [Django tips found in our private "Tracker" repo's WIKI](https://github.com/registerguard/tracker/wiki).
 
+---
+
 ### How to delete template cache fragment
 
 Navigate to your Django project.
