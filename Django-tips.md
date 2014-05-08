@@ -56,7 +56,7 @@ True
 ```
 ---
 
-### Kill a page URL cache:
+### Kill a page URL cache
 
 ```py
 >>> from django.core.cache import cache
