@@ -18,7 +18,7 @@
 * [[PostgreSQL tips (ALTERing existing table)]]
 	* [[PostgreSQL Django cheat sheet]]
 * [[Python]]
-	* [[Get an lxml tree]]
+	* [[Get an lxml tree of an xml document]]
 	* [[Install python, virtualenv, virtualenvwrapper in a brew environment]]
 	* [[Misculaneous python tips, tricks and commands]]
 * [[Ruby tips]]
