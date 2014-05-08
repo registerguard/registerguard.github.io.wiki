@@ -29,7 +29,7 @@ Done!
 
 ---
 
-### John's original version of the above info
+### John's [original version](https://docs.google.com/document/d/1n8BB0Nwscydi_druvUIhfqNt68o_S9MgY_mFbWUbYVo/edit?usp=sharing) of the above info
 
 Kill the template fragment cache:
 
