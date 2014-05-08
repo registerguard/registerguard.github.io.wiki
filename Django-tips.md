@@ -54,8 +54,9 @@ The hashlib argument below can be empty, i.e. ''
 True
 >>> cache.delete(cache_key)
 ```
+---
 
-Kill a page URL cache:
+### Kill a page URL cache:
 
 ```py
 >>> from django.core.cache import cache
