@@ -36,7 +36,7 @@ Now, comment-out the existing virtual host containers and add:
     ServerAlias www.git.local 
     ErrorLog "logs/git.local-error.log"
     CustomLog "logs/git.local-access.log" combined
-    DirectoryIndex index.html
+    DirectoryIndex index.html index.php
     <Directory "/xxx/USERNAME/github">
         IndexOptions +FancyIndexing NameWidth=*
         Options Includes FollowSymLinks Indexes
@@ -114,7 +114,7 @@ NameVirtualHost *:80
     ServerAlias www.git.local 
     ErrorLog "logs/git.local-error.log"
     CustomLog "logs/git.local-access.log" combined
-    DirectoryIndex index.html
+    DirectoryIndex index.html index.php
     <Directory "/xxx/USERNAME/github">
         IndexOptions +FancyIndexing NameWidth=*
         Options Includes FollowSymLinks Indexes
