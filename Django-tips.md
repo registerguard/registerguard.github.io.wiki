@@ -79,3 +79,47 @@ True
 False
 ```
 
+---
+
+### How to update a Django model
+
+1. Prepare your fixture:
+
+ ```bash
+ python manage.py dumpdata dox --indent=2 --format=json > ./dox/fixtures/dox.20140520.json
+ ```
+
+1. Using same code above, backup the fixture that you'll be replacing.
+
+1. Open two terminal windows (we'll call them windows **A** and **B** respectively) and log in to same server.
+
+1. In both windows, `cd` to Django project.
+
+1. In window **A**, type: `python manage.py sqlclear dox` (where `dox` is the app name). Note that `sqlreset` would also work, but that gives us more info than is needed.
+
+1. In window **B**, type: `python manage.py dbshell`; more info on [`dbshell` here](https://docs.djangoproject.com/en/dev/ref/django-admin/#dbshell).
+
+1. From window **A**, copy each line's of SQL into window **B**'s database shell prompt (`=>`); for example:
+
+ ```bash
+=> BEGIN;
+=> DROP TABLE "dox_file" cascade;
+=> ALTER TABLE "dox_page" DROP CONSTRAINT "status_id_refs_id_e05550a5" cascade;
+=> DROP TABLE "dox_pagestatus" cascade;
+=> DROP TABLE "dox_page" cascade;
+=> COMMIT;
+
+ **Note:** We've found that it is best to add `cascade` at the end of each line/statement.
+ 
+ Once you commit, the app's tables have been officially dropped (you should get positive feedback from the terminal after each line's execution).
+
+1. Next, in window **A**, run `python manage.py syncdb` to initialize your apps tables (i.e., the ones you just dropped above).
+
+1. Finally, in window **A**, load your fixture: `python manage.py loaddata ./dox/fixtures/dox.20140520.json`
+
+1. In window **A**, touch the wsgi `touch apache/django.wsgi ` to reload the Django instance. Or, you could restart Apache: `sudo service apache2 restart` (Unbuntu).
+
+That's it! You should have fresh data. Check you admin. If something went wrong, load the backup data and/or fix the fixture you were trying to import.
+
+If all goes well, you can `exit` from both windows.
+
