@@ -242,7 +242,7 @@ After installation, I edit `/Applications/XAMPP/xamppfiles/etc/httpd.conf` … B
 
 I clean up the indentation and tweak a few values. The end result looks like:
 
-```
+```apache
 ServerRoot "/Applications/XAMPP/xamppfiles"
 
 Listen 80
