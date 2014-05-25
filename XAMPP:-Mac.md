@@ -494,6 +494,12 @@ Here's what my vhosts file looks like:
 
 Now I can sync my vhosts between machines. Nice.
 
+**Don't forget to change the timezone setting** in `/Applications/XAMPP/xamppfiles/etc/php.ini`:
+
+```php
+date.timezone=America/Los_Angeles
+```
+
 Done!
 
 ---
