@@ -512,4 +512,10 @@ Done!
 
 ---
 
+### Linkages:
+
+* [Configuring VirtualHosts in XAMPP on Mac](http://answers.mak.ac.ug/kb-article/configuring-virtualhosts-xampp-mac)
+
+---
+
 That's all folks!
