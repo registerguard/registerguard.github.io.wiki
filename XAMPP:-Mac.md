@@ -439,7 +439,7 @@ ServerAdmin m@mky.io
 	Group staff
 </IfModule>
 
-Include "/Volumes/storage/Users/mhulse/Dropbox/xampp/httpd-vhosts.1.8.3-4.conf"
+Include "/Users/mhulse/Dropbox/xampp/httpd-vhosts.1.8.3-4.conf"
 ```
 
 Note that I `Include` my `httpd-vhosts.1.8.3-4.conf` file from my Dropbox folder.
@@ -458,13 +458,13 @@ Here's what my vhosts file looks like:
 </VirtualHost>
 
 <VirtualHost *:80>
-	DocumentRoot "/Volumes/storage/Users/mhulse/github"
+	DocumentRoot "/Users/mhulse/github"
 	ServerName git.local
 	ServerAlias www.git.local 
 	ErrorLog "logs/git.local-error.log"
 	CustomLog "logs/git.local-access.log" combined
 	#DirectoryIndex index.html
-	<Directory "/Volumes/storage/Users/mhulse/github">
+	<Directory "/Users/mhulse/github">
 		IndexOptions +FancyIndexing NameWidth=*
 		Options +Includes +FollowSymLinks +Indexes
 		AllowOverride All
@@ -475,13 +475,13 @@ Here's what my vhosts file looks like:
 </VirtualHost>
 
 <VirtualHost *:80>
-	DocumentRoot "/Volumes/storage/Users/mhulse/Dropbox"
+	DocumentRoot "/Users/mhulse/Dropbox"
 	ServerName dropbox.local
 	ServerAlias www.dropbox.local 
 	ErrorLog "logs/dropbox.local-error.log"
 	CustomLog "logs/dropbox.local-access.log" combined
 	#DirectoryIndex index.html
-	<Directory "/Volumes/storage/Users/mhulse/Dropbox">
+	<Directory "/Users/mhulse/Dropbox">
 		IndexOptions +FancyIndexing NameWidth=*
 		Options +Includes +FollowSymLinks +Indexes
 		AllowOverride All
@@ -499,6 +499,14 @@ Now I can sync my vhosts between machines. Nice.
 ```php
 date.timezone=America/Los_Angeles
 ```
+
+**Note:** If you have your home directory not on your main drive, then you might need to symlink your user folder:
+
+```bash
+$ sudo ln -s /Volumes/Foo/mhulse mhulse
+```
+
+… so that your vhosts can work on different machines (even though drive names may be different); the only requirement is that your user name is the same between machines.
 
 Done!
 
