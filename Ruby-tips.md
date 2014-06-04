@@ -16,7 +16,9 @@ Installation instructions can be found [on it's site](https://rvm.io/), but here
 
 ```bash
 $ \curl -L https://get.rvm.io | bash -s stable --auto-dotfiles
-# If you also need a fresh version of Ruby seperate from the system version you can append --ruby on to the end of this command.
+# If you also need a fresh version of Ruby seperate from the 
+# system version you can append --ruby 
+# on to the end of this command.
 ```
 
 Upgrade RVM:
