@@ -67,6 +67,11 @@ $ rvm alias create default ruby-2.1.1
 
 * **Docs:** [Setting the default Ruby ](https://rvm.io/rubies/default)
 
+```bash
+# TL;DR:
+$ rvm --default use 2.1.1
+```
+
 Check which version of Ruby you have installed:
 
 ```bash
