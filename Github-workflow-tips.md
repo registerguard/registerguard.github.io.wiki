@@ -29,6 +29,7 @@
 ### Quick links:
 
 * [Using Git](https://help.github.com/categories/19/articles) / [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown)
+* [10 Tips to Push Your Git Skills to the Next Level](http://www.sitepoint.com/10-tips-git-next-level/)
 
 ---
 
