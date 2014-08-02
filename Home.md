@@ -1,4 +1,4 @@
-## [[GitHub issues power user tips]]
+## [[Trix are for kids you silly Octocat!]]
 
 ## [[Django tips]]
 
