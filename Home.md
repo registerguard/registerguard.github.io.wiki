@@ -1,4 +1,4 @@
-## GitHub issues power user tip
+## [[GitHub issues power user tips]]
 
 ## [[Django tips]]
 
