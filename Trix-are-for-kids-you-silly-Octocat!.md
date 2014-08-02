@@ -40,6 +40,18 @@ Install [Octotree](https://github.com/buunguyen/octotree)!
 
 ### Moooooooove:
 
+![nick-burns-move](https://cloud.githubusercontent.com/assets/218624/3789043/a86a93f4-1a87-11e4-8138-284d8329e4b2.gif)
+
+Keyboard shortcuts:
+
 ![2014-july-github-shortcuts](https://cloud.githubusercontent.com/assets/218624/3788926/df65df60-1a7f-11e4-8d61-bb3a868d1b39.png)
 
+### GitHub cheat sheet:
 
+[GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
+
+> A collection of cool hidden and not so hidden features of Git and GitHub.
+
+---
+
+![you-are-welcome](https://cloud.githubusercontent.com/assets/218624/3789044/a86afe70-1a87-11e4-8230-e0def4236de6.gif)
