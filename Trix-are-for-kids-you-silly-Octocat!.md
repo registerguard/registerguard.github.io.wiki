@@ -38,7 +38,7 @@ Install [Octotree](https://github.com/buunguyen/octotree)!
 
 > Browser extensions (Chrome, Firefox, Safari and Opera) to display GitHub code in tree format. Useful for developers who frequently read source in GitHub and do not want to download or checkout too many repositories.
 
-### Keyboard shortcutz:
+### Moooooooove:
 
 ![2014-july-github-shortcuts](https://cloud.githubusercontent.com/assets/218624/3788926/df65df60-1a7f-11e4-8d61-bb3a868d1b39.png)
 
