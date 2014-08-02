@@ -1,3 +1,5 @@
+## GitHub issues power user tip
+
 ## [[Django tips]]
 
 ## [[Brew Node NPM Grunt tips]]
