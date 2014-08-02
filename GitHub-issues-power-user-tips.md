@@ -22,7 +22,9 @@ Here's what it looks like after everything's setup:
 
 ### Zen and the art of GitHub (Command Bar) searching:
 
-Quick tip! When searching for issues, be patient … Wait for the live results to load as a pop down window thingy … Note that some hits are from elsewhere on GitHub. Look for the hits relevant to you. For example:
+**Quick tip!** When in a repo, hit the <kbd>t</kbd> key. From there, you can do a fuzzy search of all repo files. :)
+
+**Zen tip!** When searching for issues, be patient … Wait for the live results to load as a pop down window thingy … Note that some hits are from elsewhere on GitHub. Look for the hits relevant to you. For example:
 
 ![github-search](https://cloud.githubusercontent.com/assets/218624/3788879/e495513e-1a7d-11e4-9a0f-683e232a72e6.gif)
 
