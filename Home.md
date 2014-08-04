@@ -64,8 +64,8 @@
 ## [[XAMPP]]
 
 * [[XAMPP: Mac]]
-    * [[XAMPP: Start from command line]]
-    * [[XAMPP: Start without password]]
+    * [XAMPP: Start from command line](https://community.apachefriends.org/f/viewtopic.php?f=29&t=69076#p236826)
+    * [XAMPP: Start without password](https://community.apachefriends.org/f/viewtopic.php?f=29&t=40592&p=237156) (not able to get this to work)
 * [[XAMPP: Windows]]
 
 --
