@@ -64,6 +64,8 @@
 ## [[XAMPP]]
 
 * [[XAMPP: Mac]]
+    * [[XAMPP: Start from command line]]
+    * [[XAMPP: Start without password]]
 * [[XAMPP: Windows]]
 
 --
