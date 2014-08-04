@@ -1,4 +1,4 @@
-## [[Trix are for kids you silly Octocat!]]
+## [[Trix are for kids you silly Octocat]]
 
 ## [[Django tips]]
 
