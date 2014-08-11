@@ -2,23 +2,20 @@
 
 First, install:
 
-[Tab Utilities](https://addons.mozilla.org/en-US/firefox/addon/tab-utilities/)
+* [Tab Mix Plus](https://addons.mozilla.org/en-US/firefox/addon/tab-mix-plus/) :+1: 
 
 Restart Firefox.
 
 Once installed, turn on "Tab Utilities" preference to "lock tab" (I also removed all the icons this plugin added to Firefox's chrome … i.e., right click on chrome and select "customize").
 
-Next, create a "pinned tab" for:
+Next, create "pinned tab"s for:
 
-<https://github.com/organizations/registerguard/dashboard/issues/repos?direction=desc&sort=updated&state=open>
+* <https://github.com/organizations/registerguard/dashboard/issues/repos?direction=desc&sort=updated&state=open>
+* <http://registerguard.com/csp/cms/sites/rg/pages/popular/stories.csp>
 
-Once pinned, right-click on tab and choose "Lock".
+Once pinned, right-click on tab and choose "Lock Tab" and "Protect Tab".
 
-The beauty of this plugin is that all links in that tab will open in new tabs. In other words, that pinned tab will never change. Withou this plugin, and locking, clicking on links will change the pinned tab location.
-
-Here's what it looks like after everything's setup:
-
-![pinned-locked](https://cloud.githubusercontent.com/assets/218624/3788878/e46344f0-1a7d-11e4-90b7-be84d4bac67c.png)
+The beauty of this plugin is that all links in that tab will open in new tabs. In other words, that pinned tab will never change. Without this plugin, and locking, clicking on links will change the pinned tab location.
 
 ### Zen and the art of GitHub (Command Bar) searching:
 
