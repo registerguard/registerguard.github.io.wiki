@@ -15,6 +15,10 @@ Once pinned, right-click on tab and choose "Lock Tab" and "Protect Tab".
 
 The beauty of this plugin is that all links in that tab will open in new tabs. In other words, that pinned tab will never change. Without this plugin, and locking, clicking on links will change the pinned tab location.
 
+Here's what pinned tabs look like:
+
+![tabs-mix-plus](https://cloud.githubusercontent.com/assets/218624/3882705/9c13e394-2199-11e4-9ee1-c9f1887a56ba.png)
+
 ### Zen and the art of GitHub (Command Bar) searching:
 
 **Quick tip!** When in a repo, hit the <kbd>t</kbd> key. From there, you can do a fuzzy search of all repo files. :)
