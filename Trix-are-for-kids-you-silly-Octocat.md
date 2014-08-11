@@ -6,8 +6,6 @@ First, install:
 
 Restart Firefox.
 
-Once installed, turn on "Tab Utilities" preference to "lock tab" (I also removed all the icons this plugin added to Firefox's chrome … i.e., right click on chrome and select "customize").
-
 Next, create "pinned tab"s for:
 
 * <https://github.com/organizations/registerguard/dashboard/issues/repos?direction=desc&sort=updated&state=open>
