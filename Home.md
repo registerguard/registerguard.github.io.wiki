@@ -1,3 +1,5 @@
+# THIS WIKI IS PUBLIC!!!!!!!!!!!
+
 ## [[Trix are for kids you silly Octocat]]
 
 ## [[Django tips]]
