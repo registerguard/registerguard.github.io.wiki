@@ -23,11 +23,6 @@
 
 --
 
-## [[How Tos]]
-
-* [[Remove OS X Server.app]]
-* [[Run legacy.com obituary scraper]]
-
 ## [[Links & resources]]
 
 ## [[NGINX]]
