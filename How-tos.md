@@ -1,1 +1,0 @@
-## [[Run legacy.com obituary scraper]]
