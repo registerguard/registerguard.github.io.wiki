@@ -1,5 +1,7 @@
 ### 2014 update:
 
+Has placeholders for [Fontawesome](http://fontawesome.io/):
+
 ```html
 <a title="Tweet this" class="social social-twitter fa-stack fa-lg" href="https://twitter.com/intent/tweet?text=YOUR-TITLE&amp;url=YOUR-URL&amp;via=TWITTER-HANDLE" target="_blank" rel="nofollow">
 	<i class="fa fa-circle fa-stack-2x" aria-hidden="true"></i><i class="fa fa-twitter fa-stack-1x fa-inverse" aria-hidden="true"></i>
