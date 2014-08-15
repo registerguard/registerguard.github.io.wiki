@@ -180,3 +180,4 @@ See also: [ST2: Setup](https://github.com/registerguard/registerguard.github.com
 ### Links:
 
 * [Sublime Text Config: The best way to configure sublime text.](http://eduardolopes.github.io/sublime-config/)
+* [Setting Up Sublime Text 3 for Full Stack Python Development](https://realpython.com/blog/python/setting-up-sublime-text-3-for-full-stack-python-development/)
