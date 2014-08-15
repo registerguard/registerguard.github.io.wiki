@@ -31,16 +31,20 @@ Copy/paste/replace the contents of your settings file with:
 ```json
 {
 	"always_show_minimap_viewport": true,
-	"auto_complete_commit_on_tab": false,
+	"auto_complete": false,
+	"auto_complete_commit_on_tab": true,
 	"auto_match_enabled": true,
 	"bold_folder_labels": true,
 	"caret_style": "phase",
 	"close_windows_when_empty": false,
 	"color_scheme": "Packages/User/Monokai Soda.tmTheme",
 	"detect_indentation": false,
+	"draw_indent_guides": true,
 	"drag_text": true,
 	"draw_white_space": "all",
 	"fade_fold_buttons": true,
+	"find_selected_text": true,
+	"fold_buttons": false,
 	"folder_exclude_patterns":
 	[
 	],
@@ -67,7 +71,21 @@ Copy/paste/replace the contents of your settings file with:
 	"line_padding_bottom": 1,
 	"line_padding_top": 1,
 	"open_files_in_new_window": false,
+	"match_brackets": true,
+	"match_brackets_angle": false,
+	"match_brackets_braces": true,
+	"match_brackets_content": true,
+	"match_brackets_square": true,
+	"new_window_settings":
+	{
+		"hide_open_files": true,
+		"show_tabs": true,
+		"side_bar_visible": true,
+		"status_bar_visible": true
+	},
 	"preview_on_click": true,
+	"remember_open_files": true,
+	"remember_open_folders": true,
 	"rulers":
 	[
 		36,
@@ -82,6 +100,7 @@ Copy/paste/replace the contents of your settings file with:
 	],
 	"save_on_focus_lost": false,
 	"scroll_past_end": true,
+	"show_full_path": true,
 	"show_encoding": true,
 	"show_line_endings": true,
 	"smart_indent": true,
@@ -89,6 +108,8 @@ Copy/paste/replace the contents of your settings file with:
 	"theme": "Soda Dark 3.sublime-theme",
 	"tree_animation_enabled": true,
 	"trim_automatic_white_space": false,
+	"use_simple_full_screen": true,
+	"vintage_start_in_command_mode": false,
 	"wide_caret": true,
 	"word_wrap": false
 }
