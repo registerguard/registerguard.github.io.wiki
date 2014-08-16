@@ -108,7 +108,6 @@ Copy/paste/replace the contents of your settings file with:
 	"theme": "Soda Dark 3.sublime-theme",
 	"tree_animation_enabled": true,
 	"trim_automatic_white_space": false,
-	"use_simple_full_screen": true,
 	"vintage_start_in_command_mode": false,
 	"wide_caret": true,
 	"word_wrap": false
