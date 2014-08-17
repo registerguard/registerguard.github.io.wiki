@@ -66,4 +66,10 @@
 
 --
 
+## Parallels
+
+* [[Connecting to Mac virtual hosts from Parallels Windows]]
+
+--
+
 ## [[Useful-Software-Programs]]
