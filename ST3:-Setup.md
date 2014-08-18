@@ -31,7 +31,7 @@ Copy/paste/replace the contents of your settings file with:
 ```json
 {
 	"always_show_minimap_viewport": true,
-	"auto_complete": false,
+	"auto_complete": true,
 	"auto_complete_commit_on_tab": true,
 	"auto_match_enabled": true,
 	"bold_folder_labels": true,
