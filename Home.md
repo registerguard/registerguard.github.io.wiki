@@ -45,7 +45,7 @@
 
 * [[ST2: Setup]]
 * [[ST3: Setup]]
-* [[ST3: Projects]]
+* [[ST3: Projects & workspaces]]
 
 --
 
