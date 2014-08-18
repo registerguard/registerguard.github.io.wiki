@@ -22,6 +22,10 @@ I've created a folder in my Dropbox labled "sublime" and I store all my projects
 1. Choose your project's folder (most likely will be your repo folder).
 1. That's it!
 
+### Workspaces:
+
+Every project can have a unique workspace (see video below). Workspaces are saved automatically.
+
 ### Video tutorials:
 
 * [Sublime Text Workflow - Projects](https://www.youtube.com/watch?v=7oCg9tzL9v8)
