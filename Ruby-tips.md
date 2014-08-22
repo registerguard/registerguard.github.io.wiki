@@ -15,7 +15,8 @@ On OS X, use [Ruby Version Manager (RVM)](http://rvm.io/) to manage ruby gems.
 Installation instructions can be found [on it's site](https://rvm.io/), but here's a quick glimpse:
 
 ```bash
-$ \curl -L https://get.rvm.io | bash -s stable --auto-dotfiles
+$ \curl -L https://get.rvm.io | bash -s stable --ignore-dotfiles
+# --ignore-dotfiles = don't add anything to '*rc' / '*profile'.
 # If you also need a fresh version of Ruby seperate from the 
 # system version you can append --ruby 
 # on to the end of this command.
