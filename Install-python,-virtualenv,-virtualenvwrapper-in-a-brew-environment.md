@@ -156,8 +156,7 @@ pip install virtualenvwrapper
 Setup your `virtualenvs` folder.
 
 ```bash
-cd ~ # Or cd $HOME
-mkdir .virtualenvs
+cd; mkdir .virtualenvs
 ```
 
 Add these lines to your `.bash_profile`:
