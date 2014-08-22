@@ -37,10 +37,21 @@ $ rvm get master
 Added the below to my `.bash_profile`:
 
 ```bash
+# Add RVM to PATH for scripting:
+export PATH=${PATH}:$HOME/.rvm/bin
+
 if [[ -s $HOME/.rvm/scripts/rvm ]]; then
   source $HOME/.rvm/scripts/rvm;
 fi
 ```
+
+Test if everything is working:
+
+```bash
+type rvm | head -1
+rvm is a function # This is what you want to see.
+```
+
 Install a fresh version of Ruby if RVM is installed but it uses your system Ruby
 
 ```
