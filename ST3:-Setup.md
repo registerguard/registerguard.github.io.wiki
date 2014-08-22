@@ -20,7 +20,7 @@ Download instructions [found here](https://sublime.wbond.net/installation).
 
 1. Following the same steps from above ...
 1. Install the package "**Theme - Soda**".
-1. Open your user's settings file (<kbd>Sublime Text</kbd> `>` <kbd>Preferences</kbd> `>` <kbd>Settings - User</kbd>) and add `"theme": "Soda Light 3.sublime-theme",`.
+1. Open your user's settings file (<kbd>Sublime Text</kbd> `>` <kbd>Preferences</kbd> `>` <kbd>Settings - User</kbd>) and add `"theme": "Soda Dark 3.sublime-theme",`.
 1. Download and install Soda's [Syntax Highlighting Colour Schemes](https://github.com/buymeasoda/soda-theme#syntax-highlighting-colour-schemes).
 1. Restart ST3.
 
