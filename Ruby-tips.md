@@ -2,6 +2,18 @@ Below are notes from the perspective of a Ruby noobie; I can't guarantee anythin
 
 ---
 
+Before doing anything, make sure XCODE is installed (download from App Store).
+
+Next, run:
+
+```bash
+$ xcode-select --install
+```
+
+… this installs the XCODE "command line developer tools".
+
+---
+
 Check ruby version:
 
 ```bash
