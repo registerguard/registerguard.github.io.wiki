@@ -42,7 +42,7 @@ to the `model.py` would do (and you have to add the above to the `model.py` to k
 
 ```sql
 BEGIN;
-    ALTER TABLE turin_story
+ALTER TABLE turin_story
     ADD "freelance" boolean not null default false;
 COMMIT;
 ```
