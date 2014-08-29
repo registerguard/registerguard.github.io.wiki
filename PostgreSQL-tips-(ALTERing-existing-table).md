@@ -37,3 +37,12 @@ The above creates what adding
 ```
 
 to the `model.py` would do (and you have to add the above to the `model.py` to keep the ORM happy).
+
+**Another example of adding a column:**
+
+```sql
+BEGIN;
+    ALTER TABLE turin_story
+    ADD "freelance" boolean not null default false;
+COMMIT;
+```
