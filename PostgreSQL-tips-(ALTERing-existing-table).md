@@ -38,7 +38,7 @@ The above creates what adding
 
 to the `model.py` would do (and you have to add the above to the `model.py` to keep the ORM happy).
 
-**Another example of adding a column:**
+**Another example of adding a column to an existing table:**
 
 ```sql
 BEGIN;
