@@ -14,11 +14,11 @@ To get to this preferences, click the virtual machine gear icon:
 
 > To break this behavior, un-check: <kbd>Configure...</kbd> -> <kbd>Shared Profile</kbd>: `Share Mac user folders with Windows` box:
 
-![3](https://cloud.githubusercontent.com/assets/218624/4257845/bc8eb08e-3ac8-11e4-84b9-62838c161bb6.png)
+![3b](https://cloud.githubusercontent.com/assets/218624/4257948/741bb9e4-3aca-11e4-88b7-e01f4523e15c.png)
 
 > **Important:** If you don't want Windows apps polluting your Mac side, disable <kbd>Share Windows applications with Mac</kbd>:
 
-![4](https://cloud.githubusercontent.com/assets/218624/4257842/bc8c3de0-3ac8-11e4-87fe-43ed2e1832dc.png)
+![4b](https://cloud.githubusercontent.com/assets/218624/4257947/74142cd8-3aca-11e4-8b52-6d6f500dcf96.png)
 
 ![5](https://cloud.githubusercontent.com/assets/218624/4257841/bc8ae184-3ac8-11e4-8528-877d0a112035.png)
 
