@@ -69,6 +69,7 @@
 
 ## Parallels
 
+* [[Parallels Virtual Machine Preferences]]
 * [[Connecting to Mac virtual hosts from Parallels Windows]]
 
 --
