@@ -27,3 +27,6 @@ To get to this preferences, click the virtual machine gear icon:
 ![7](https://cloud.githubusercontent.com/assets/218624/4257844/bc8eb5fc-3ac8-11e4-975d-cb2eb217a316.png)
 
 ![8](https://cloud.githubusercontent.com/assets/218624/4257839/bc6dcb1c-3ac8-11e4-8aca-bf858536399c.png)
+
+If you're keyboard shortcuts aren't working, try this:
+https://cloud.githubusercontent.com/assets/96007/4279890/f9c8f874-3d25-11e4-84fa-727d6955a563.png
