@@ -28,5 +28,5 @@ To get to this preferences, click the virtual machine gear icon:
 
 ![8](https://cloud.githubusercontent.com/assets/218624/4257839/bc6dcb1c-3ac8-11e4-8aca-bf858536399c.png)
 
-If you're keyboard shortcuts aren't working, try this:
+If you're keyboard shortcuts/Command key combos aren't working, try this Virtual Machine setting:
 ![9](https://cloud.githubusercontent.com/assets/96007/4279890/f9c8f874-3d25-11e4-84fa-727d6955a563.png)
