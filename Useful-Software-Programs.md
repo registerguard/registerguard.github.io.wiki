@@ -22,6 +22,6 @@
 
 ## Code Development
 * **GitHub GUI:** [GitHub for Mac](http://mac.github.com/) - another clever name :)
-* **Markdown Editor:** [Mou](http://mouapp.com/)
+* **Markdown Editor:** [Mou](http://mouapp.com/) or [MacDown](http://macdown.uranusjr.com/)(has GitHub-flavored Markdown support)
 * **Shell/Terminal:** Terminal - pre-installed
 * **FTP:** [Transmit](http://panic.com/transmit/)
