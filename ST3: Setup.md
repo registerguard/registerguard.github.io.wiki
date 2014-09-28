@@ -38,10 +38,14 @@ Copy/paste/replace the contents of your settings file with:
 	"close_windows_when_empty": false,
 	"color_scheme": "Packages/User/Monokai Soda.tmTheme",
 	"detect_indentation": false,
-	"draw_indent_guides": true,
 	"drag_text": true,
+	"draw_indent_guides": true,
 	"draw_white_space": "all",
 	"fade_fold_buttons": true,
+	"file_exclude_patterns":
+	[
+		".DS_Store"
+	],
 	"find_selected_text": true,
 	"fold_buttons": false,
 	"folder_exclude_patterns":
@@ -69,7 +73,6 @@ Copy/paste/replace the contents of your settings file with:
 	"indent_to_bracket": true,
 	"line_padding_bottom": 1,
 	"line_padding_top": 1,
-	"open_files_in_new_window": false,
 	"match_brackets": true,
 	"match_brackets_angle": false,
 	"match_brackets_braces": true,
@@ -82,6 +85,7 @@ Copy/paste/replace the contents of your settings file with:
 		"side_bar_visible": true,
 		"status_bar_visible": true
 	},
+	"open_files_in_new_window": false,
 	"preview_on_click": true,
 	"remember_open_files": true,
 	"remember_open_folders": true,
@@ -99,8 +103,8 @@ Copy/paste/replace the contents of your settings file with:
 	],
 	"save_on_focus_lost": false,
 	"scroll_past_end": true,
-	"show_full_path": true,
 	"show_encoding": true,
+	"show_full_path": true,
 	"show_line_endings": true,
 	"smart_indent": true,
 	"soda_folder_icons": true,
