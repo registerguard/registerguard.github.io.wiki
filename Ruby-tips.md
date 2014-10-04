@@ -2,6 +2,21 @@ Below are notes from the perspective of a Ruby noobie; I can't guarantee anythin
 
 ---
 
+### TL;DR:
+
+Assuming everything Ruby is installed:
+
+```bash
+# Update rvm:
+$ rvm get stable
+# Update rvm Ruby:
+$ rvm install current && rvm use current
+# Update gems:
+$ gem update
+```
+
+---
+
 Before doing anything, make sure XCODE is installed (download from App Store).
 
 Next, run:
