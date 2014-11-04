@@ -46,3 +46,7 @@ ALTER TABLE turin_story
     ADD "freelance" boolean not null default false;
 COMMIT;
 ```
+If your **ALTER** hangs, your table could be locked. To see what's locking it:
+```sql
+SELECT * FROM pg_locks WHERE relation=(SELECT oid FROM pg_class WHERE relname='ballot_contest');
+```
