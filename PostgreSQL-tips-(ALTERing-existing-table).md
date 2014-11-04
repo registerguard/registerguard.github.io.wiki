@@ -47,6 +47,13 @@ ALTER TABLE turin_story
 COMMIT;
 ```
 If your **ALTER** hangs, your table could be locked. To see what's locking it (where `ballot_contest` is the table in question):
+
 ```sql
-SELECT * FROM pg_locks WHERE relation=(SELECT oid FROM pg_class WHERE relname='ballot_contest');
+SELECT * 
+    FROM pg_locks 
+    WHERE relation = (
+                        SELECT oid 
+                            FROM pg_class 
+                            WHERE relname='ballot_contest'
+);
 ```
