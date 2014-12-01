@@ -46,11 +46,11 @@ ALTER TABLE turin_story
     ADD "freelance" boolean not null default false;
 COMMIT;
 ```
-This one is a URLField with default length of 200:
+This one is a URLField named `image_url` with default length of 200:
 
 ```sql
 BEGIN;
-ALTER TABLE lights_location ADD "lights_image_url" varchar(200) not null default '';
+ALTER TABLE lights_location ADD "image_url" varchar(200) not null default '';
 COMMIT;
 ```
 
