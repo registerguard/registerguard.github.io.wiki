@@ -46,7 +46,7 @@ ALTER TABLE turin_story
     ADD "freelance" boolean not null default false;
 COMMIT;
 ```
-
+This one is a URLField with default length of 200:
 
 ```sql
 BEGIN;
