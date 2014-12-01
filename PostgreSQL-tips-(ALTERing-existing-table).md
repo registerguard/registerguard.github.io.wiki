@@ -38,7 +38,7 @@ The above creates what adding
 
 to the `model.py` would do (and you have to add the above to the `model.py` to keep the ORM happy).
 
-**Another example of adding a column to an existing table:**
+**Two examples of adding a column to an existing table:**
 
 ```sql
 BEGIN;
@@ -46,6 +46,14 @@ ALTER TABLE turin_story
     ADD "freelance" boolean not null default false;
 COMMIT;
 ```
+
+
+```sql
+BEGIN;
+ALTER TABLE lights_location ADD "lights_image_url" varchar(200) not null default '';
+COMMIT;
+```
+
 If your **ALTER** hangs, your table could be locked. To see what's locking it (where `ballot_contest` is the table in question):
 
 ```sql
