@@ -31,6 +31,8 @@
 
 ## [[PostgreSQL tips (ALTERing existing table)]]
 
+## [[PostgreSQL tips: Creating a new database]]
+
 ## [[Python]]
 
 * [[Get an lxml tree of an xml document]]
