@@ -1,4 +1,4 @@
 ```bash
-$ psql posgtres
+$ psql postgres
 ```
 logs you into PostgreSQL as `postgres` user.
