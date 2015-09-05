@@ -29,9 +29,9 @@
 
 ## [[NGINX]]
 
-## [[PostgreSQL tips (ALTERing existing table)]]
+## [[PostgreSQL tips: ALTERing existing table]]
 
-## [[PostgreSQL tips: Creating a new database]]
+## [[PostgreSQL tips: Creating a new Django database]]
 
 ## [[Python]]
 
