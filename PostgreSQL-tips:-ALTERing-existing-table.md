@@ -65,4 +65,4 @@ SELECT *
                             WHERE relname='ballot_contest'
 );
 ```
-Also see the (private) page: https://bitbucket.org/registerguard/turin/wiki/Manually%20adding%20columns%20to%20models.py
+Also see the (private) page: https://bitbucket.org/registerguard/turin/wiki/Manually%20adding,%20adjusting%20columns%20to%20models.py
