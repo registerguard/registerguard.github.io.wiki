@@ -53,6 +53,7 @@ BEGIN;
 ALTER TABLE lights_location ADD "image_url" varchar(200) not null default '';
 COMMIT;
 ```
+Also see the (private) page: https://bitbucket.org/registerguard/turin/wiki/Manually%20adding,%20adjusting%20columns%20to%20models.py
 
 If your **ALTER** hangs, your table could be locked. To see what's locking it (where `ballot_contest` is the table in question):
 
@@ -65,4 +66,4 @@ SELECT *
                             WHERE relname='ballot_contest'
 );
 ```
-Also see the (private) page: https://bitbucket.org/registerguard/turin/wiki/Manually%20adding,%20adjusting%20columns%20to%20models.py
+Then `sudo kill [pid]` on the locks revealed.
