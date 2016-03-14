@@ -1,4 +1,4 @@
-> Much of the below is also covered here:  
+> **Note:** Much of the below is also covered here:  
 www.djangobook.com/en/2.0/chapter10.html#adding-fields  
 
 To **enlarge an existing column**:
