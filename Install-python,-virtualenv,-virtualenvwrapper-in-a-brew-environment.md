@@ -163,7 +163,7 @@ Add these lines to your `.bash_profile`:
 
 **#Set VIRTUALENVWRAPPER_PYTHON path to which pythin used to install virtualenvwra**
 **pper**
-**export VIRTUALENVWRAPPER_PYTHON=/usr/local/bin/python3**
+`export VIRTUALENVWRAPPER_PYTHON=/usr/local/bin/python3`
 
 ```bash
 # Python virtual environments:
