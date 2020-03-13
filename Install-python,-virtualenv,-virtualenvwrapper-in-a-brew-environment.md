@@ -166,7 +166,7 @@ Add these lines to your `.bash_profile`:
 # https://github.com/registerguard/registerguard.github.com/wiki/Install-python,-virtualenv,-virtualenvwrapper-in-a-brew-environment
 export WORKON_HOME=$HOME/.virtualenvs
 #export WORKON_HOME=/tmp/foo/.virtualenvs
-export VIRTUALENVWRAPPER_VIRTUALENV_ARGS='--no-site-packages'
+export VIRTUALENVWRAPPER_VIRTUALENV_ARGS=''
 export PIP_VIRTUALENV_BASE=$WORKON_HOME
 export PIP_RESPECT_VIRTUALENV=true
 if [[ -r /usr/local/bin/virtualenvwrapper.sh ]]; then
@@ -191,7 +191,7 @@ Now let's create our virtual environment!
 I decided to call mine `django_1_3`, so I can run multiple versions of Django and keep them organized by name.
 
 ```bash
-$ mkvirtualenv --no-site-packages django_1.3
+$ mkvirtualenv django_1.3
 New python executable in django_1.3/bin/python
 Installing setuptools............done.
 Installing pip...............done.
